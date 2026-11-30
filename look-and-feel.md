@@ -66,3 +66,15 @@ Forma has six color schemes. Each scheme has these colors:
 Colors are hex values, such as `#1a1a1a`.
 
 **Default color scheme** is the scheme that colors the header, the footer and every page outside the home page sections. Each [home page section]({{ '/home-page/' | relative_url }}) picks its own scheme.
+
+## Footer payment icons
+
+**Forma theme core → Configure → Footer payment icons** (off by default)
+
+Tick **Show payment icons** and the methods your store takes: Visa, Mastercard, American Express, Discover, Diners
+Club, JCB, Maestro, UnionPay, PayPal, Apple Pay and Google Pay. They show as their brand marks in the footer's bottom
+bar. nopCommerce cannot tell which cards your payment plugins accept, so pick only the ones they really do.
+
+The icons are from [activemerchant/payment_icons](https://github.com/activemerchant/payment_icons) (MIT licence,
+copyright Shopify Inc.); the licence is in `Plugins/Misc.FormaCore/PaymentIcons/LICENSE`. The marks belong to their
+owners and show only that your store takes those payment methods.

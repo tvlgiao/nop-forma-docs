@@ -5,6 +5,54 @@ permalink: /release-notes/
 lead: What's new in each version of Forma for nopCommerce.
 ---
 
+## 1.1.3
+
+- **Footer payment icons**: show the payment methods your store takes (Visa, Mastercard, American Express, Discover,
+  Diners Club, JCB, Maestro, UnionPay, PayPal, Apple Pay, Google Pay) in the footer's bottom bar. Off until you turn it
+  on; see [Look and feel](/look-and-feel/#footer-payment-icons).
+
+## 1.1.2
+
+- Faster pages on phones: the home, category and product pages load only the stylesheets they use; the home page
+  fetches fewer pictures before its first picture shows; the store logo comes as a small copy instead of the full upload.
+- Without JavaScript, the menu on phones and tablets takes its own scrolling row instead of covering the logo.
+- Drop-down arrows follow the text colour, so they show on dark colour schemes.
+- Cart drawer: a quantity being typed is kept, and not sent early, when another line updates.
+
+## 1.1.1
+
+Changes from a review by a business analyst, a designer and shoppers:
+
+- Product page: colour swatches work with the keyboard and name the chosen value; one accordion for description,
+  specifications, shipping and care; reviews with a summary, *Write a review* and cards; quick view side by side on
+  larger screens and as a bottom sheet on phones.
+- Catalog and search: cards line up whatever their details; filter chips with *Clear all*; the Back button steps through
+  filter, sort and page changes; new setting [Search in product descriptions](/header-and-menu/#search); prices in
+  search suggestions.
+- Cart, checkout and account: order summary beside the checkout steps; Checkout higher on the phone cart; account
+  overview, order cards with status, address cards; show password on register.
+- Home and global: compact hero on phones, swipeable testimonials, one focus-ring colour, cleaner 404, blog, contact
+  and empty pages.
+- Fix: category product sections on the home page include subcategories (when the store shows them).
+
+## 1.1.0
+
+New storefront features, each with its own card on the Forma theme core *Configure* page:
+
+- [Mobile bottom navigation](/header-and-menu/#mobile-bottom-navigation) (Home, Search, Cart, Account) on phones.
+  **On by default**: turn it off under *Mobile bottom navigation*.
+- [Announcement bar](/header-and-menu/#announcement-bar): up to three messages per store and language. Off by default.
+- Cart drawer and cart page: [free-shipping progress](/product-page/#cart-drawer) and a drawer footer with Checkout
+  and View cart.
+- Product page: [trust row, information blocks](/product-page/#trust-row-and-information-blocks), collapsible
+  specifications, [recently viewed products](/product-page/#recently-viewed).
+- [Product cards](/product-page/#card-details): manufacturer line, *Sold out* badge, sale badge ("Sale" or "-15%"),
+  colour swatches.
+- [Product options](/product-page/#product-options): drop-down attributes as buttons.
+- Category pages: filters in a drawer on tablets and phones.
+- Home page sections: [product carousel](/home-page/#product-grid), [Shop the look](/home-page/#shop-the-look),
+  [Trust strip](/home-page/#trust-strip) and [Video](/home-page/#video); a separate hero height on phones.
+
 ## 1.0.0
 
 First release of Forma for nopCommerce 5.00.

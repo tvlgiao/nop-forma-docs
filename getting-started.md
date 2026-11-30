@@ -34,8 +34,10 @@ nopCommerce does not upload a theme over one that is already there ("A theme wit
 
 1. Back up the site folder and the database.
 2. Stop the site (in IIS, stop the site or its application pool; elsewhere, stop the service or container).
-3. Delete the folders `Themes/Forma` and `Plugins/Misc.FormaCore`, then copy the same two folders from the new package in their place.
-4. Start the site. On its first start the plugin updates its texts; the first page loads take a few seconds longer while nopCommerce makes the new picture sizes.
+3. Delete the folders `Themes/Forma` and `Plugins/Misc.FormaCore`, then copy the same two folders from the new package in their place. If you keep a copy of the old plugin folder, keep it outside `Plugins`: a second copy inside it stops nopCommerce from starting ("A plugin with 'Misc.FormaCore' system name is already defined").
+4. Start the site. On its first start the plugin adds the texts of the new version; your settings and home page sections stay as they were. The first page loads take a few seconds longer while nopCommerce makes the new picture sizes.
+
+The [release notes](/release-notes/) list what each version adds, and which new features are on by default.
 
 <div class="callout">
 <p>Do not uninstall <em>Forma theme core</em> to update it: uninstalling deletes its settings and home sections.</p>
