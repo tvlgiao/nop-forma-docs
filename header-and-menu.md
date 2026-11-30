@@ -2,7 +2,7 @@
 layout: default
 title: Header and menu
 permalink: /header-and-menu/
-lead: Forma's header menu is nopCommerce's own main menu. Add a mega menu, and let long menus fold into More.
+lead: Forma's header menu is nopCommerce's own main menu. Add a mega menu, an announcement bar above the header and a tab bar on phones.
 ---
 
 {% include figure.html src="mega-menu" alt="The Forma header with the Furniture mega menu open: Living room, Dining and Bedroom columns, each with a picture, and a Shop all Furniture link" caption="A mega menu built from the Furniture category and its subcategories." eager=true %}
@@ -61,6 +61,30 @@ On phones the same menu opens in a side drawer from the menu button.
 
 ## Search
 
-When product search is on (**Configuration → Settings → Catalog settings → Search enabled**), the search icon in the header opens a search dialog. It uses nopCommerce's own search box, so search autocomplete works as set in **Catalog settings**.
+When product search is on (**Configuration → Settings → Catalog settings → Search enabled**), the search icon in the header opens a search dialog. It uses nopCommerce's own search box, so search autocomplete works as set in **Catalog settings**. Suggestions show each product's picture and price.
+
+**Search in product descriptions** (Forma theme core → Configure → *Search*, on by default): a search also matches the short and full descriptions, not only product names. The advanced search on the search page keeps its own setting.
 
 {% include figure.html src="search" alt="The Forma search dialog open over the home page, with suggestions for the word chair" caption="The search dialog with autocomplete suggestions." %}
+
+## Announcement bar
+
+**Forma theme core → Configure → Announcement bar** (off by default)
+
+Up to three short messages at the very top of every page, such as a delivery offer.
+
+- **Text** (up to 200 characters) and an optional **Link**: a page of your store (`/shipping-returns`) or a full
+  http(s) address. A message left empty is not shown. Each message can be translated per language.
+- **Color scheme**: one of your color schemes; the bar uses its surface color.
+- **Rotate messages** and **Seconds per message** (3 to 10): with more than one message, the next one shows by
+  itself; shoppers can pause it.
+- **Shoppers can close it**: a close button; the bar stays closed in that browser until the messages change.
+- With a store selected in the store scope, tick **Messages for this store** to give that store its own messages.
+
+## Mobile bottom navigation
+
+**Forma theme core → Configure → Mobile bottom navigation** (on by default)
+
+On screens narrower than 750 pixels, a tab bar stays at the bottom of the page: **Home**, **Search**, **Cart** (with
+the number of items) and **Account**. **Hide while scrolling down** slides it away while shoppers scroll down and
+brings it back when they scroll up. Untick **Show on phones** to remove it.

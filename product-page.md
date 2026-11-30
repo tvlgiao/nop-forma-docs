@@ -2,12 +2,12 @@
 layout: default
 title: Product cards and product page
 permalink: /product-page/
-lead: What Forma adds to product cards, the product page and the cart. None of it needs a setting.
+lead: What Forma adds to product cards, the product page and the cart, and the settings that shape them.
 ---
 
 ## Category pages
 
-Category pages show products as a grid or a list. Shoppers switch with the buttons above the products.
+Category pages show products as a grid or a list. Shoppers switch with the buttons above the products. On tablets and phones the filters open in a drawer from the *Filters* button; the chosen filters show as chips above the products, with *Clear all*.
 
 <div class="shots">
 {% include figure.html src="category-grid" alt="The Living Room category page in grid view: a category sidebar and four product cards" caption="Grid view." eager=true %}
@@ -34,9 +34,47 @@ On touch screens these buttons are hidden and the card links to the product page
 
 {% include figure.html src="quick-view" alt="The quick view window for the Arlo Three-Seat Sofa, with pictures, price, quantity and an Add to cart button" caption="Quick view." %}
 
+### Card details
+
+**Forma theme core → Configure → Product cards**
+
+- **Show the manufacturer**: the product's first manufacturer, above its name.
+- **Sale badge**: the word *Sale*, or the percentage saved from the old price (*-15%*). Applying a preset sets this
+  too: *Sale* for Atelier and Noble, the percentage for Living and Luma.
+- **Show color swatches**: the colours of the product's first *Color squares* attribute under the price, up to four,
+  then the number of others.
+
+Products nobody can buy (out of stock without back orders, or no longer available) always show a *Sold out* badge.
+
 ## Product page
 
 {% include figure.html src="product" alt="The Wren Dining Chair product page: picture gallery on the left, name, price and Add to cart on the right" caption="A product page." %}
+
+### Product options
+
+Radio-list attributes show as buttons and colour squares as round swatches. With **Show drop-down lists as buttons**
+(Forma theme core → Configure → *Product options*), drop-down list attributes become buttons too; an optional one gets
+a *None* button. Shoppers without JavaScript still get the drop-down.
+
+### Trust row and information blocks
+
+**Forma theme core → Configure → Product page: trust row and info blocks**
+
+Under the *Add to cart* button of every product page:
+
+- **Trust row**: up to three short reassurances, each with an icon (choose *Hidden* to leave one out) and a text per
+  language.
+- **Info blocks (topics)**: the system names of topics to show as collapsible blocks, separated by commas, for example
+  `ShippingInfo, ProductCare`. The topic's title is the block's heading. Topics that are unpublished, password protected
+  or not in the store are skipped.
+
+The product's specifications show in a collapsible block too.
+
+### Recently viewed
+
+**Forma theme core → Configure → Product page: recently viewed**: a row of the products the shopper viewed last, at
+the bottom of the product page (1 to 8 products). It needs **Recently viewed products enabled** in
+**Configuration → Settings → Catalog settings**, and stays hidden until the shopper has viewed another product.
 
 ### Sticky add to cart
 
@@ -47,5 +85,13 @@ On phones, a bar with the product name, the price and an **Add to cart** button 
 ## Cart drawer
 
 After *Add to cart*, the **cart drawer** opens with the cart contents. Shoppers can change quantities, remove items, go to checkout or open the cart page. The cart icon in the header opens the drawer too.
+
+**Forma theme core → Configure → Cart drawer**:
+
+- **Free shipping progress**: how much more the shopper needs for free shipping, in the drawer and on the cart page.
+  It shows only when *Free shipping over X* is on in **Configuration → Settings → Shipping settings**, which sets the
+  amount.
+- **Order note link**: *Add a note to your order* in the drawer, linking to the cart page. It shows only when the store
+  has a text box checkout attribute (**Catalog → Attributes → Checkout attributes**).
 
 {% include figure.html src="cart-drawer" alt="The cart drawer open on the right of a product page: one item with quantity buttons, the subtotal, a Checkout button and a Go to cart link" caption="The cart drawer." %}

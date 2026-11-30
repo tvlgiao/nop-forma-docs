@@ -47,6 +47,10 @@ That's the **Swiper** widget from the nopCommerce sample data. Turn it off in **
 
 Your store asks for a captcha to subscribe. The section then shows its text only, and the footer newsletter box takes subscriptions.
 
+### A tab bar appeared at the bottom of my store on phones after updating.
+
+That is the **Mobile bottom navigation** (Home, Search, Cart, Account), added in 1.1.0 and on by default. To remove it, untick *Show on phones* under **Forma theme core → Configure → Mobile bottom navigation**. See [Header and menu](/header-and-menu/#mobile-bottom-navigation).
+
 ## Product cards
 
 ### Cards don't change picture on hover.
@@ -56,6 +60,12 @@ The hover picture is the product's second picture. Add a second picture to the p
 ### The quick view button doesn't show on my phone.
 
 Card buttons show on devices with a mouse. On touch screens the card opens the product page.
+
+## Footer
+
+### The payment icons don't show in my footer.
+
+They are off by default. Under **Forma theme core → Configure → Footer payment icons**, tick *Show payment icons* and at least one payment method, then save. See [Look and feel](/look-and-feel/#footer-payment-icons).
 
 ## Design
 

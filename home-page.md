@@ -55,6 +55,7 @@ Full-width slides with text on a picture.
 
 - **Slides**: each slide has a picture, an eyebrow (short label above the heading), a heading, text, two buttons (label and link), a text position (top, center or bottom; left, center or right) and a **Text box opacity (%)** from 0 (none) to 100. Use **Add slide** and **Remove slide** to manage slides.
 - **Height**: Small, Medium, Large, or Picture proportions.
+- **Height on phones**: the same choices, or *Same as desktop*, so a tall desktop hero can stay compact on phones.
 - **Play automatically**: moves to the next slide by itself; shoppers can pause it. **Seconds per slide** sets the speed, from 3 to 20.
 
 Upload hero pictures at least 2000 pixels wide.
@@ -70,6 +71,7 @@ Upload hero pictures at least 2000 pixels wide.
   - *From a category*: choose the **Category**.
 - **Number of products**: from 1 to 24.
 - **Columns on desktop**: from 2 to 5.
+- **Layout**: *Grid*, or *Carousel*: one row that scrolls sideways, with arrows and a progress bar on computers, swipe on phones and tablets, and the arrow keys on a keyboard.
 
 ### Category grid
 
@@ -120,6 +122,33 @@ Subscribes visitors to your store's newsletter: the same list as the footer box.
 - **Note under the form**: plain text, for example a privacy note.
 
 If your store asks for a captcha to subscribe, the section shows its text without the form, and the footer box takes the subscription.
+
+### Shop the look
+
+A room picture with up to 5 dots, each linked to a product. A click (or tap) on a dot opens a card with the product's picture, price and a link to it; on phones and tablets the card opens at the bottom of the screen.
+
+1. Choose the section **Picture**, then click *Save and continue edit*: the form shows the picture with numbered dots.
+2. For each dot, type at least three letters of a product name in **Product** and pick it from the list.
+3. To place a dot, click its *Place on the picture* button, then click the spot on the picture. **Across (%)** and **Down (%)** fill in; you can also type them (0 is the left or top edge, 100 the right or bottom edge).
+
+The card opens beside a dot near the left or right edge of the picture, above a dot low on it, and below the others. A dot without a product, or with a product shoppers cannot see, is not shown.
+
+### Trust strip
+
+Up to 4 short promises (delivery, returns, quality…). Each item has an **Icon** (or *None*), a title and a line of text, translatable per language.
+
+### Video
+
+A poster picture with a play button; the video opens in a window over the page. Paste the video's address in **Video link**:
+
+- YouTube: `https://www.youtube.com/watch?v=…`, `https://youtu.be/…` or a Shorts link;
+- Vimeo: `https://vimeo.com/…`;
+- a file: an `.mp4`, `.webm` or `.m4v` file on your store (`/files/clip.mp4`) or at an http(s) address.
+
+Any other address is refused with a warning and the section is not shown. YouTube plays from its privacy-enhanced (no-cookie) address and Vimeo without tracking; nothing loads from either site until a visitor presses play.
+
+- **Proportions**: the poster's shape, 16:9, 4:3, square or 9:16.
+- The section **Picture** is the poster.
 
 ## Languages
 
