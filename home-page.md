@@ -7,7 +7,7 @@ lead: Build the home page from sections. Add, edit, reorder and hide them in the
 
 Go to **Configuration → Local plugins → Forma theme core → Configure** and click **Edit home page sections**.
 
-{% include figure.html src="admin-home-sections" alt="The Forma home page sections list in the nopCommerce admin: each section's type, heading, display order and Shown button" caption="The home page sections list." eager=true %}
+{% include figure.html src="admin-home-sections" alt="The Forma home page sections list in the nopCommerce admin: each section's type, heading, display order, status and Hide button" caption="The home page sections list." eager=true %}
 
 ## Replace the nopCommerce home page blocks
 
@@ -20,7 +20,7 @@ Widgets placed in home page zones still show. If your store was installed with s
 - **Add a section**: below the list, choose a section type and click **Add section**.
 - **Edit a section**: click **Edit** to set its content and display order.
 - **Display order**: sections show by display order, lowest first, like categories and products in nopCommerce.
-- **Shown / Hidden**: click the button to hide a section or show it again. A hidden section keeps its settings.
+- **Status** and **Hide / Show**: the badge says whether a section is on the home page; click **Hide** to take it off or **Show** to bring it back. A hidden section keeps its settings.
 - **Delete**: removes the section and its settings. To keep the settings, hide the section instead.
 
 {% include figure.html src="admin-home-section-edit" alt="Editing a Hero slideshow section in the nopCommerce admin: general settings and the first slide" caption="Editing a section." %}
