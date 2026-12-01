@@ -5,6 +5,22 @@ permalink: /release-notes/
 lead: What's new in each version of Forma for nopCommerce.
 ---
 
+## 1.1.4
+
+Fixes from a sixth review round:
+
+- Every page: the theme's stylesheets stay in their intended order when nopCommerce bundles them (home carousels,
+  login and account pages showed wrongly with bundling on).
+- Home sections: hero slides, testimonial photos and brand logos have a picture upload with a preview again.
+- Wide screens: page content and the hero's text line up with the header; short rows of related and recently viewed
+  products are centred.
+- Product page: sharper main pictures on large and high-density screens.
+- Add to cart: a failed request shows a message by the button.
+- Checkout: the order summary shows the subtotal until the total is known; address errors list one line per field;
+  *Checkout as guest* comes first on the checkout login page.
+- Cookie notice: a bar along the bottom of the screen in the theme's colours.
+- Admin: [Apply preset](/look-and-feel/#presets) asks before it replaces your settings.
+
 ## 1.1.3
 
 - **Footer payment icons**: show the payment methods your store takes (Visa, Mastercard, American Express, Discover,
