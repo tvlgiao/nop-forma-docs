@@ -15,6 +15,10 @@ nopCommerce 5.00.x. See [Getting started]({{ '/getting-started/' | relative_url 
 
 Click **Restart application** after uploading, install **Forma theme core** under **Configuration → Local plugins**, restart again, then select **Forma** under **Configuration → Settings → General settings → Store theme**.
 
+### Forma looks plain, and the home page has no Forma sections.
+
+The **Forma theme core** plugin is not installed or not enabled. The theme still shows your pages without it, but with default fonts and colors and without the home page sections and the other Forma settings. Install and enable **Forma theme core** under **Configuration → Local plugins**, then restart the application.
+
 ### Why doesn't my store look like the demo?
 
 The [live demo]({{ site.demo_url }}) uses its own products, pictures, menu and home page sections. Set up your [main menu]({{ '/header-and-menu/' | relative_url }}) and [home page sections]({{ '/home-page/' | relative_url }}) with your own content.
