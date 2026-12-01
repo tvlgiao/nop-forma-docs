@@ -17,7 +17,7 @@ Click **Restart application** after uploading, install **Forma theme core** unde
 
 ### Forma looks plain, and the home page has no Forma sections.
 
-The **Forma theme core** plugin is not installed or not enabled. The theme still shows your pages without it, but with default fonts and colors and without the home page sections and the other Forma settings. Install and enable **Forma theme core** under **Configuration → Local plugins**, then restart the application.
+The **Forma theme core** plugin is not installed or not enabled. The theme still shows your pages without it, but with default fonts and colors and without the home page sections and the other Forma settings. Install **Forma theme core** under **Configuration → Local plugins** and restart the application; then check that it is active under **Configuration → Widgets**, where Forma must stay active to apply its design settings and home page sections.
 
 ### Why doesn't my store look like the demo?
 
