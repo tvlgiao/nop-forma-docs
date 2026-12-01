@@ -19,8 +19,18 @@ A preset is a complete look in one click: fonts, buttons, layout and every color
 2. Click **Apply preset**.
 
 <div class="callout callout--warn">
-<p>Applying a preset replaces your fonts, buttons, layout and every color scheme with the preset's values. Note any values you want to keep before you apply one.</p>
+<p>Applying a preset replaces your fonts, buttons, layout and every color scheme with the preset's values, and cannot be undone: Forma asks you to confirm first. Note any values you want to keep before you apply one.</p>
 </div>
+
+The same home page with each preset:
+
+{% include figure.html src="preset-atelier" alt="The demo home page with the Atelier preset: Playfair Display headings, square dark buttons on a warm light background" caption="**Atelier** (the default): Playfair Display and Source Sans 3, square buttons, warm light schemes." %}
+
+{% include figure.html src="preset-living" alt="The demo home page with the Living preset: Cormorant headings, slightly rounded buttons on a near-white background" caption="**Living**: Cormorant and DM Sans, slightly rounded buttons, cool light schemes." %}
+
+{% include figure.html src="preset-luma" alt="The demo home page with the Luma preset: Lora headings, pill-shaped buttons in sentence case on a soft pink-white background" caption="**Luma**: Lora and DM Sans, pill buttons, soft light schemes." %}
+
+{% include figure.html src="preset-noble" alt="The demo home page with the Noble preset: DM Serif Display headings in white on a dark header and dark text box" caption="**Noble**: DM Serif Display and Manrope, square buttons, dark schemes. Upload a light version of your logo for its dark header." %}
 
 ## Typography
 
