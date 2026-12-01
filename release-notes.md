@@ -5,6 +5,23 @@ permalink: /release-notes/
 lead: What's new in each version of Forma for nopCommerce.
 ---
 
+## 1.1.5
+
+Polish from the sixth and seventh review rounds:
+
+- Product page: the wishlist button shows when a product is saved; action buttons in one row; two columns from
+  tablet width.
+- Catalog and header: one layout switch at 1024 pixels; card names stay at two lines; a side drawer for the menu on
+  tablets; Esc closes the More menu.
+- Cart and checkout: a new thank-you page; order details and the confirm step aligned; cart drawer totals dim while
+  a quantity saves.
+- Forms: errors returned by the server are announced and focused; empty password, review and comment fields are
+  caught before sending.
+- Pages: full empty states for recently viewed, search and compare; the sitemap shows the category tree; the
+  store-closed page shows only the notice.
+- Admin: the [home sections](/home-page/) list shows each section's status with Hide and Show; out-of-range numbers
+  are refused with a message; the preset reads "(modified)" after you change its values.
+
 ## 1.1.4
 
 Fixes from a sixth review round:
