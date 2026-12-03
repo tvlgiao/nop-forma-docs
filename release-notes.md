@@ -5,6 +5,30 @@ permalink: /release-notes/
 lead: What's new in each version of Forma for nopCommerce.
 ---
 
+## 1.1.6
+
+An eighth design review, checked on the four [live demos](/live-demos/), one for each preset:
+
+- Color: every preset's color schemes meet WCAG AA contrast (secondary text, links, stars, sale and error text, field
+  borders); a section on another color scheme keeps that scheme's text colors; dark schemes get dark form fields; the
+  Configure page [warns](/look-and-feel/#color-schemes) when an accent color is too light for links or count badges.
+- Layout: a page header with breadcrumbs on every page; the home page's first section sits right under the header;
+  refined type scale, heading weights, fields and buttons.
+- Catalog: card and product page pictures share one portrait shape; refreshed swatches, pagination, filter drawer and
+  ratings; card names no longer clip the tails of letters; a *Featured* sort; the toolbar stays on one row on tablets
+  and the page-size choice follows the filtered results.
+- Product: quick view on desktop with a full-height picture column; four related products, without a lone card on
+  the last row; the quick search shows old prices struck through.
+- Cart and checkout: *Estimated total* until shipping is known, *Free* for free shipping, no tax line when the tax is
+  zero; addresses in postal order on the Addresses page, in order details and at the confirm step; empty phone and
+  fax lines are hidden.
+- Account and pages: more space between the account menu and the page; FAQ questions written as `<details>` show as an
+  accordion; the forum search field has a visible border.
+
+Updating from 1.1.5 or earlier: replace the two folders as in
+[Update to a new version](/getting-started/#update-to-a-new-version); the plugin adds its new texts the first time the
+store starts.
+
 ## 1.1.5
 
 Polish from the sixth and seventh review rounds:
