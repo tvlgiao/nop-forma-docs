@@ -12,6 +12,7 @@ Forma is an editorial storefront theme for nopCommerce 5.00. It comes as one pac
 {% include figure.html src="home" alt="The Forma demo store home page: a header with the main menu and a full-width hero slide" caption="The home page of the Forma live demo." eager=true %}
 
 <ul class="cards">
+  <li><a href="{{ '/live-demos/' | relative_url }}"><strong>Live demos</strong><span>Four demo stores, one for each preset.</span></a></li>
   <li><a href="{{ '/getting-started/' | relative_url }}"><strong>Getting started</strong><span>Requirements, installing the ZIP package and choosing the theme.</span></a></li>
   <li><a href="{{ '/look-and-feel/' | relative_url }}"><strong>Look and feel</strong><span>Presets, typography, layout, buttons and color schemes.</span></a></li>
   <li><a href="{{ '/header-and-menu/' | relative_url }}"><strong>Header and menu</strong><span>The main menu, the mega menu, the More menu and search.</span></a></li>
@@ -22,9 +23,9 @@ Forma is an editorial storefront theme for nopCommerce 5.00. It comes as one pac
   <li><a href="{{ '/support/' | relative_url }}"><strong>Support</strong><span>How to contact PapaThemes.</span></a></li>
 </ul>
 
-## Live demo
+## Live demos
 
-See Forma running on a nopCommerce store with sample furniture and home decor products: [{{ site.demo_url | remove: 'https://' }}]({{ site.demo_url }}).
+Forma runs on four demo stores, one for each preset: outdoor furniture, clothing, skincare and jewelry. Open them from [Live demos]({{ '/live-demos/' | relative_url }}).
 
 {% include figure.html src="home-mobile" alt="The Forma demo home page on a phone" caption="The demo home page on a phone." mobile=true %}
 

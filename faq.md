@@ -21,7 +21,7 @@ The **Forma theme core** plugin is not installed or not enabled. The theme still
 
 ### Why doesn't my store look like the demo?
 
-The [live demo]({{ site.demo_url }}) uses its own products, pictures, menu and home page sections. Set up your [main menu]({{ '/header-and-menu/' | relative_url }}) and [home page sections]({{ '/home-page/' | relative_url }}) with your own content.
+The [live demos]({{ '/live-demos/' | relative_url }}) use their own products, pictures, menu and home page sections. Set up your [main menu]({{ '/header-and-menu/' | relative_url }}) and [home page sections]({{ '/home-page/' | relative_url }}) with your own content.
 
 ## Header and menu
 

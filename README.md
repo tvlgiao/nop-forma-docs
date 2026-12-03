@@ -9,6 +9,7 @@ It is a plain Jekyll site. GitHub Pages builds it from the `main` branch root; n
 
 - Pages are Markdown files in the repository root (`getting-started.md`, `home-page.md`, …).
 - The sidebar menu is `_data/nav.yml`.
+- The live demo stores on `/live-demos/` are `_data/demos.yml`.
 - Layout and styles: `_layouts/default.html`, `assets/css/site.css`.
 - Admin labels must match the Forma theme core plugin's resource strings and nopCommerce's own admin labels exactly.
   Write in American English.
@@ -26,7 +27,6 @@ node scripts/image-sizes.mjs
 
 | Key | What it does |
 | --- | --- |
-| `demo_url` | The live demo store, linked in the header, footer and pages. |
 | `contact_url` | The PapaThemes contact page, linked from the header, footer, /support/ and the 404 page. |
 | `theme_version` | The version shown in the footer. |
 

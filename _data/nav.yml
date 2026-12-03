@@ -1,6 +1,7 @@
 - title: Start here
   items:
     - { title: Overview, url: / }
+    - { title: Live demos, url: /live-demos/ }
     - { title: Getting started, url: /getting-started/ }
     - { title: Look and feel, url: /look-and-feel/ }
 - title: Store features
