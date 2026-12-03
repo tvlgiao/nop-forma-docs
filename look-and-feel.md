@@ -22,15 +22,15 @@ A preset is a complete look in one click: fonts, buttons, layout and every color
 <p>Applying a preset replaces your fonts, buttons, layout and every color scheme with the preset's values, and cannot be undone: Forma asks you to confirm first. Note any values you want to keep before you apply one.</p>
 </div>
 
-The same home page with each preset:
+Each preset on its own [live demo store]({{ '/live-demos/' | relative_url }}):
 
-{% include figure.html src="preset-atelier" alt="The demo home page with the Atelier preset: Playfair Display headings, square dark buttons on a warm light background" caption="**Atelier** (the default): Playfair Display and Source Sans 3, square buttons, warm light schemes." %}
+{% include figure.html src="preset-atelier" alt="The Forma Home demo with the Atelier preset: Playfair Display headings, square dark buttons in capitals on a warm light background" caption="**Atelier** (the default), on Forma Home: Playfair Display and Source Sans 3, square buttons, warm light schemes." %}
 
-{% include figure.html src="preset-living" alt="The demo home page with the Living preset: Cormorant headings, slightly rounded buttons on a near-white background" caption="**Living**: Cormorant and DM Sans, slightly rounded buttons, cool light schemes." %}
+{% include figure.html src="preset-living" alt="The Forma Wear demo with the Living preset: Cormorant headings, slightly rounded buttons in capitals on a near-white background" caption="**Living**, on Forma Wear: Cormorant and DM Sans, slightly rounded buttons, cool light schemes." %}
 
-{% include figure.html src="preset-luma" alt="The demo home page with the Luma preset: Lora headings, pill-shaped buttons in sentence case on a soft pink-white background" caption="**Luma**: Lora and DM Sans, pill buttons, soft light schemes." %}
+{% include figure.html src="preset-luma" alt="The Forma Skin demo with the Luma preset: Lora headings, pill-shaped buttons in sentence case on a soft pink-white background" caption="**Luma**, on Forma Skin: Lora and DM Sans, pill buttons, soft light schemes." %}
 
-{% include figure.html src="preset-noble" alt="The demo home page with the Noble preset: DM Serif Display headings in white on a dark header and dark text box" caption="**Noble**: DM Serif Display and Manrope, square buttons, dark schemes. Upload a light version of your logo for its dark header." %}
+{% include figure.html src="preset-noble" alt="The Forma Jewel demo with the Noble preset: DM Serif Display headings in white on a dark header and dark text box" caption="**Noble**, on Forma Jewel: DM Serif Display and Manrope, square buttons, dark schemes. Upload a light version of your logo for its dark header." %}
 
 ## Typography
 
@@ -73,7 +73,10 @@ Forma has six color schemes. Each scheme has these colors:
 - Accent and Accent hover
 - Button, Button text and Outline button
 
-Colors are hex values, such as `#1a1a1a`.
+Colors are hex values, such as `#1a1a1a`. The presets' schemes meet WCAG AA contrast. If an accent color is too light
+(or too dark) for links on the scheme's background, or for the button text on the cart and wishlist count badges, the
+Configure page highlights it and shows a warning under the color schemes with the contrast ratio (text needs at least
+4.5:1).
 
 **Default color scheme** is the scheme that colors the header, the footer and every page outside the home page sections. Each [home page section]({{ '/home-page/' | relative_url }}) picks its own scheme.
 

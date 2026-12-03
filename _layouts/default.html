@@ -23,7 +23,7 @@
         <span class="brand__sub">nopCommerce theme documentation</span>
       </a>
       <nav class="header-links" aria-label="Help">
-        <a class="header-links__demo" href="{{ site.demo_url }}">Live demo</a>
+        <a class="header-links__demo" href="{{ '/live-demos/' | relative_url }}"{% if page.url == '/live-demos/' %} aria-current="page"{% endif %}>Live demos</a>
         <a href="{{ '/support/' | relative_url }}"{% if page.url == '/support/' %} aria-current="page"{% endif %}>Support</a>
         <a class="button button--small" href="{{ site.contact_url }}">Contact</a>
       </nav>
@@ -56,7 +56,7 @@
 
   <footer class="site-footer">
     <p>{{ site.theme_name }} {{ site.theme_version }} for {{ site.platform }}, by {{ site.theme_author }}. &copy; {{ site.time | date: '%Y' }} {{ site.theme_author }}.</p>
-    <p><a href="{{ site.demo_url }}">Live demo</a> · <a href="{{ '/support/' | relative_url }}">Support</a> · <a href="{{ site.contact_url }}">Contact PapaThemes</a> · <a href="{{ '/release-notes/' | relative_url }}">Release notes</a></p>
+    <p><a href="{{ '/live-demos/' | relative_url }}">Live demos</a> · <a href="{{ '/support/' | relative_url }}">Support</a> · <a href="{{ site.contact_url }}">Contact PapaThemes</a> · <a href="{{ '/release-notes/' | relative_url }}">Release notes</a></p>
   </footer>
   <script>
     // Collapse the menu by default on small screens; it stays a native <details> so it works without this script.

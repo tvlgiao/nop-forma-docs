@@ -152,3 +152,16 @@ blockquote p:last-child { margin-bottom: 0; }
 .shots .shot--mobile { max-width: none; }
 /* Phone screenshots sit side by side, two to a row on a phone */
 .shots:has(.shot--mobile) { grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); }
+
+/* Live demo cards: the store name link covers the whole card */
+.demos { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.25rem; margin: 1.5rem 0; padding: 0; list-style: none; }
+.demos li { position: relative; margin: 0; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: var(--bg); }
+.demos li:hover, .demos li:focus-within { border-color: var(--accent); }
+.demos img { display: block; width: 100%; height: auto; border-bottom: 1px solid var(--border); }
+.demos h2 { margin: 0.85rem 1rem 0.25rem; padding: 0; border: 0; font-size: 1.15rem; }
+.demos h2 a::after { content: ""; position: absolute; inset: 0; }
+.demos h2 a:focus-visible { outline: none; }
+.demos h2 a:focus-visible::after { outline: 3px solid var(--focus); outline-offset: -3px; border-radius: var(--radius); }
+.demos p { margin: 0 1rem 1rem; color: var(--muted); font-size: 0.95rem; }
+.demos strong { color: var(--text); }
+.demos__url { overflow-wrap: anywhere; }
