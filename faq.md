@@ -71,6 +71,17 @@ Card buttons show on devices with a mouse. On touch screens the card opens the p
 
 They are off by default. Under **Forma theme core → Configure → Footer payment icons**, tick *Show payment icons* and at least one payment method, then save. See [Look and feel](/look-and-feel/#footer-payment-icons).
 
+### Can I change or remove "Theme designed by PapaThemes" in the footer?
+
+Yes. It is the locale resource `Forma.Footer.DesignedBy` (default: `Theme designed by {0}`, where `{0}` becomes the
+PapaThemes link). Under **Configuration → Languages**, click **Edit** on a language, open **String resources**, search
+for `Forma.Footer.DesignedBy` and edit its value:
+
+- to reword it, keep `{0}` where the PapaThemes link goes, for example `Design: {0}`;
+- to hide it, set the value to `-` (any text without `{0}` hides the line).
+
+Do this for each language your store uses. Plugin updates keep your value.
+
 ## Design
 
 ### Can I stop the store from loading Google Fonts?
@@ -80,3 +91,15 @@ Yes. Untick **Load fonts from Google Fonts** in the [Typography]({{ '/look-and-f
 ### I applied a preset and lost my colors.
 
 Applying a preset replaces fonts, buttons, layout and every color scheme. Set your colors again under **Color schemes**, or apply the preset you used before and adjust it.
+
+### My store turned dark after updating.
+
+From 1.1.7 Forma has a dark mode that follows each visitor's device setting by default, so visitors whose device is
+set to dark see the dark look. To keep the store light, untick **Enable dark mode** under **Forma theme core →
+Configure → Color schemes → Light and dark mode**. See [Dark mode]({{ '/look-and-feel/#dark-mode' | relative_url }}).
+
+### My logo looks different in dark mode.
+
+nopCommerce keeps one logo, made for a light background, so Forma shows it inverted where dark mode turns the header
+or footer dark. A separate dark-mode logo is planned. See
+[The logo in dark mode]({{ '/look-and-feel/#the-logo-in-dark-mode' | relative_url }}).
