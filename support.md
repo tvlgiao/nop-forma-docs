@@ -17,7 +17,7 @@ lead: How to get help with Forma from PapaThemes.
 Include these details so we can help on the first reply:
 
 - Your store URL.
-- Your **nopCommerce version** and **Forma version**. Both are shown under **Configuration → Local plugins** (the version of *Forma theme core*).
+- Your **nopCommerce version** and **Forma version**. The nopCommerce version is at the bottom of every admin page and under **System → System information**; the Forma version is the version of *Forma theme core* under **Configuration → Local plugins**.
 - What you expected, what happened, and the steps or page where we can see it.
 - A screenshot or a short screen recording.
 

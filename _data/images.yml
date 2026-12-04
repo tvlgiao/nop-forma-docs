@@ -4,7 +4,7 @@
 "admin-home-sections": { w: 1440, h: 900 }
 "admin-main-menu": { w: 1440, h: 900 }
 "admin-menu-item-grid": { w: 1440, h: 900 }
-"card-hover": { w: 1140, h: 433 }
+"card-hover": { w: 1140, h: 502 }
 "cart-drawer": { w: 1440, h: 900 }
 "category-grid": { w: 1440, h: 900 }
 "category-list": { w: 1440, h: 900 }
@@ -19,11 +19,11 @@
 "product": { w: 1440, h: 900 }
 "quick-view": { w: 1440, h: 900 }
 "search": { w: 1440, h: 900 }
-"section-categories": { w: 1440, h: 1503 }
+"section-categories": { w: 1440, h: 1272 }
 "section-hero": { w: 1440, h: 738 }
 "section-image-text": { w: 1440, h: 825 }
-"section-logos": { w: 1440, h: 235 }
+"section-logos": { w: 1440, h: 347 }
 "section-newsletter": { w: 1440, h: 270 }
-"section-products": { w: 1440, h: 864 }
-"section-testimonials": { w: 1440, h: 483 }
+"section-products": { w: 1440, h: 1541 }
+"section-testimonials": { w: 1440, h: 481 }
 "sticky-add-to-cart": { w: 780, h: 1688 }

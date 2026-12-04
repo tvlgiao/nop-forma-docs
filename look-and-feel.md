@@ -7,13 +7,19 @@ lead: Set Forma's presets, fonts, page width, buttons, color schemes and dark mo
 
 All of these settings are on one page: **Configuration → Local plugins → Forma theme core → Configure**.
 
-{% include figure.html src="admin-configure" alt="The Forma theme core configuration page in the nopCommerce admin, with the Presets panel at the top" caption="The Forma theme core settings page." eager=true %}
+{% include figure.html src="admin-configure" alt="The Forma theme core configuration page in the nopCommerce admin: the store scope selector, the Home page sections panel and the Presets panel with Home (modified) selected" caption="The Forma theme core settings page." eager=true %}
 
-Changes show on the storefront as soon as you click **Save**.
+Changes show on the storefront as soon as you click **Save**. The page has several **Save** buttons: the one under
+*Color schemes* saves Typography, Layout, Buttons and Color schemes; each panel below it (Announcement bar, Mobile
+bottom navigation, Footer payment icons, Cart drawer, the product page panels, Product cards, Product options and
+Search) has its own **Save** and saves only that panel.
+
+A number outside its range is saved as the nearest limit, except in *Seconds per message* (announcement bar) and
+*Number of products* (recently viewed): there Forma shows a message and saves nothing from that panel.
 
 ## Presets
 
-A preset is a complete look in one click: fonts, buttons, layout and every color scheme. Forma has four presets: **Home**, **Wear**, **Skin** and **Jewel**, each named after its [live demo store]({{ '/live-demos/' | relative_url }}).
+A preset is a complete look in one click: fonts, buttons, layout and every color scheme. Forma has four presets: **Home** (the default on a new install), **Wear**, **Skin** and **Jewel**, each named after its [live demo store]({{ '/live-demos/' | relative_url }}).
 
 <div class="callout">
 <p>Before 1.1.7 the presets were named Atelier (now Home), Living (now Wear), Luma (now Skin) and Noble (now Jewel). Updating to 1.1.7 renames the preset saved for each store; nothing else changes.</p>
@@ -26,11 +32,29 @@ A preset is a complete look in one click: fonts, buttons, layout and every color
 <p>Applying a preset replaces your fonts, buttons, layout and every color scheme with the preset's values, and cannot be undone: Forma asks you to confirm first. Note any values you want to keep before you apply one.</p>
 </div>
 
+What a preset sets:
+
+- **Typography**: heading font, body font, heading size scale, heading letter spacing and body line height;
+- **Layout**: page width and page margin;
+- **Buttons**: every button setting;
+- **Color schemes**: all six schemes, light and dark colors, and the default color scheme;
+- the product cards' **Sale badge** (see [Card details]({{ '/product-page/#card-details' | relative_url }})).
+
+It keeps **Load fonts from Google Fonts**, both logo widths, the three light and dark mode settings, and every other
+panel's settings.
+
+Once you change a value the preset set, the list shows the preset as, for example, **Home (modified)**. Apply the
+preset again to go back to its values.
+
+In a multi-store installation, applying a preset with a store selected in the store scope gives that store its own
+value for every setting in Typography, Layout, Buttons and Color schemes (the ones the preset does not set keep their
+current value, now stored for that store). See [Multi-store]({{ '/multi-store/' | relative_url }}).
+
 Each preset on its own [live demo store]({{ '/live-demos/' | relative_url }}):
 
 {% include figure.html src="preset-atelier" alt="The Forma Home demo with the Home preset: Playfair Display headings, square dark buttons in capitals on a warm light background" caption="**Home** (the default), on Forma Home: Playfair Display and Source Sans 3, square buttons, warm light schemes." %}
 
-{% include figure.html src="preset-living" alt="The Forma Wear demo with the Wear preset: Cormorant headings, slightly rounded buttons in capitals on a near-white background" caption="**Wear**, on Forma Wear: Cormorant and DM Sans, slightly rounded buttons, cool light schemes." %}
+{% include figure.html src="preset-living" alt="The Forma Wear demo with the Wear preset: Cormorant headings, slightly rounded buttons in capitals on a near-white background" caption="**Wear**, on Forma Wear: Cormorant and DM Sans, slightly rounded buttons, near-white light schemes." %}
 
 {% include figure.html src="preset-luma" alt="The Forma Skin demo with the Skin preset: Lora headings, pill-shaped buttons in sentence case on a soft pink-white background" caption="**Skin**, on Forma Skin: Lora and DM Sans, pill buttons, soft light schemes." %}
 
@@ -40,12 +64,12 @@ Each preset on its own [live demo store]({{ '/live-demos/' | relative_url }}):
 
 | Setting | What it does |
 | --- | --- |
-| Heading font | Font family for headings, from the Google Fonts list. |
-| Body font | Font family for body text. |
-| Load fonts from Google Fonts | Untick it when the store must not contact Google (GDPR) or you self-host the fonts. Pages then use the fonts' system fallbacks. |
-| Heading size scale (%) | Makes every heading larger or smaller, from 80 to 150. |
+| Heading font | Font family for headings. The list holds 18 Google Fonts families: Playfair Display, Cormorant, Cormorant Garamond, Lora, DM Serif Display, Libre Baskerville, EB Garamond, Fraunces, Merriweather, Source Sans 3, DM Sans, Manrope, Inter, Jost, Work Sans, Nunito Sans, Montserrat and Outfit. |
+| Body font | Font family for body text, from the same list. |
+| Load fonts from Google Fonts | On by default. Untick it when the store must not contact Google (GDPR) or you self-host the fonts. Pages then use the fonts' system fallbacks. |
 | Heading letter spacing | In hundredths of an em, from -5 to 10. |
 | Body line height | From 1.0 to 2.4. |
+| Heading size scale (%) | Makes every heading larger or smaller, from 80 to 150. |
 
 ## Layout
 
@@ -60,7 +84,7 @@ Each preset on its own [live demo store]({{ '/live-demos/' | relative_url }}):
 
 | Setting | What it does |
 | --- | --- |
-| Button corner radius (px) | 0 gives square buttons; 40 or more gives pill buttons. |
+| Button corner radius (px) | From 0 (square buttons) to 40 (pill buttons). Toolbar selects, view buttons, cards and panels follow it too. |
 | Button vertical padding (px) | From 0 to 40. |
 | Button horizontal padding (px) | From 0 to 80. |
 | Button font size | `sm`, `base` or `md`. |
@@ -84,7 +108,10 @@ Colors are hex values, such as `#1a1a1a`. The presets' schemes meet WCAG AA cont
 Configure page highlights it and shows a warning under the color schemes with the contrast ratio (text needs at least
 4.5:1).
 
-**Default color scheme** is the scheme that colors the header, the footer and every page outside the home page sections. Each [home page section]({{ '/home-page/' | relative_url }}) picks its own scheme.
+**Default color scheme** is the scheme that colors the header, the footer and every page outside the home page sections. Each [home page section]({{ '/home-page/' | relative_url }}) and the [announcement bar]({{ '/header-and-menu/#announcement-bar' | relative_url }}) pick their own scheme.
+
+The schemes are named `scheme-1` to `scheme-6` in every list that offers them. In a multi-store installation, tick
+**Override color schemes for this store** to give a store its own schemes.
 
 ## Dark mode
 
@@ -118,10 +145,26 @@ for a later version.
 
 **Forma theme core → Configure → Footer payment icons** (off by default)
 
-Tick **Show payment icons** and the methods your store takes: Visa, Mastercard, American Express, Discover, Diners
-Club, JCB, Maestro, UnionPay, PayPal, Apple Pay and Google Pay. They show as their brand marks in the footer's bottom
-bar. nopCommerce cannot tell which cards your payment plugins accept, so pick only the ones they really do.
+Tick **Show payment icons**, then under **Icons** tick the methods your store takes: Visa, Mastercard, American
+Express, Discover, Diners Club, JCB, Maestro, UnionPay, PayPal, Apple Pay and Google Pay (Visa, Mastercard, American
+Express, PayPal, Apple Pay and Google Pay are ticked at first). Click the panel's **Save**. They show as their brand
+marks in the footer's bottom bar. nopCommerce cannot tell which cards your payment plugins accept, so pick only the
+ones they really do.
+
+The icons show in the order of the list above.
 
 The icons are from [activemerchant/payment_icons](https://github.com/activemerchant/payment_icons) (MIT licence,
 copyright Shopify Inc.); the licence is in `Plugins/Misc.FormaCore/PaymentIcons/LICENSE`. The marks belong to their
 owners and show only that your store takes those payment methods.
+
+## Storefront texts
+
+Forma's storefront words are locale resources whose names start with `Forma.`, for example `Forma.Badge.Sale`
+(*Sale*), `Forma.Cart.Title` (*Your cart*) and `Forma.Footer.DesignedBy` (*Theme designed by {0}*). Change them under
+**Configuration → Languages**: click **Edit** on a language, open **String resources** and search for the name.
+
+<div class="callout callout--warn">
+<p>A plugin update writes Forma's resources again, so it resets any <code>Forma.</code> text you reworded, except
+<code>Forma.Footer.DesignedBy</code>, which updates keep. Note your changes before you update. See
+<a href="{{ '/faq/#can-i-change-or-remove-theme-designed-by-papathemes-in-the-footer' | relative_url }}">the footer credit</a>.</p>
+</div>
