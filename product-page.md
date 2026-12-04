@@ -40,7 +40,7 @@ On touch screens these buttons are hidden and the card links to the product page
 
 - **Show the manufacturer**: the product's first manufacturer, above its name.
 - **Sale badge**: the word *Sale*, or the percentage saved from the old price (*-15%*). Applying a preset sets this
-  too: *Sale* for Atelier and Noble, the percentage for Living and Luma.
+  too: *Sale* for Home and Jewel, the percentage for Wear and Skin.
 - **Show color swatches**: the colours of the product's first *Color squares* attribute under the price, up to four,
   then the number of others.
 

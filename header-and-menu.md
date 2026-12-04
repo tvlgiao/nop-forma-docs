@@ -2,7 +2,7 @@
 layout: default
 title: Header and menu
 permalink: /header-and-menu/
-lead: Forma's header menu is nopCommerce's own main menu. Add a mega menu, an announcement bar above the header and a tab bar on phones.
+lead: Forma's header menu is nopCommerce's own main menu. Add a mega menu, an announcement bar above the header and a tab bar on phones, and set the logo width.
 ---
 
 {% include figure.html src="mega-menu" alt="The Forma header with the Furniture mega menu open: Living room, Dining and Bedroom columns, each with a picture, and a Shop all Furniture link" caption="A mega menu built from the Furniture category and its subcategories." eager=true %}
@@ -66,6 +66,27 @@ When product search is on (**Configuration → Settings → Catalog settings →
 **Search in product descriptions** (Forma theme core → Configure → *Search*, on by default): a search also matches the short and full descriptions, not only product names. The advanced search on the search page keeps its own setting.
 
 {% include figure.html src="search" alt="The Forma search dialog open over the home page, with suggestions for the word chair" caption="The search dialog with autocomplete suggestions." %}
+
+## Logo width
+
+**Forma theme core → Configure → Layout**
+
+The header logo is the one uploaded in nopCommerce (**Configuration → Settings → General settings → Store
+information → Logo**). Two settings set how wide it may be:
+
+| Setting | What it does |
+| --- | --- |
+| Logo width (px) | The largest width of the logo on screens 1024 px wide and up, from 60 to 400 (default 130). The logo is at most 40 px tall. |
+| Logo width on mobile (px) | The largest width on screens under 1024 px wide, from 60 to 300 (default 148). The logo is at most 32 px tall. |
+
+The logo keeps its proportions: a wide logo reaches the width, a tall one stops at the height. A value outside the
+range is saved as the nearest limit.
+
+## Light/dark switch
+
+From 1.1.7 the header can show a sun/moon button that switches the store between light and dark, and the mobile menu
+a *Theme* row. Turn it on or off with **Show the light/dark switch to visitors**; see
+[Dark mode]({{ '/look-and-feel/#dark-mode' | relative_url }}).
 
 ## Announcement bar
 

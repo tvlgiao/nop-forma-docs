@@ -5,6 +5,41 @@ permalink: /release-notes/
 lead: What's new in each version of Forma for nopCommerce.
 ---
 
+## 1.1.7
+
+Dark mode, logo width settings and a design review of the live demos:
+
+- Presets renamed after their [live demo stores](/live-demos/): Atelier is now **Home**, Living is **Wear**, Luma is
+  **Skin** and Noble is **Jewel**. The update renames the preset saved for each store; nothing else changes. The demo
+  stores moved to `nop-forma-wear`, `nop-forma-skin` and `nop-forma-jewel.papathemes.com` (Forma Home stays on
+  `nop-forma-demo`); the old `nop-forma-living`, `nop-forma-luma` and `nop-forma-noble` addresses redirect. The
+  entries below keep the names used at the time.
+- [Dark mode](/look-and-feel/#dark-mode): **Enable dark mode**, **Default mode** (System, Dark, Light) and **Show the
+  light/dark switch to visitors**, with a dark palette for every color scheme and preset. Visitors get a sun/moon
+  button in the header and a *Theme* row in the mobile menu, and their choice is remembered. The logo is shown
+  inverted where dark mode turns a light header or footer dark; a separate dark-mode logo is planned.
+- [Logo width](/header-and-menu/#logo-width): **Logo width (px)** and **Logo width on mobile (px)**; the logo keeps its
+  shape and the header does not shift while it loads.
+- Footer: the "Theme designed by PapaThemes" line is the locale resource `Forma.Footer.DesignedBy`; reword it or set
+  it to `-` to hide it, and plugin updates keep your value. See the [FAQ](/faq/#footer).
+- Catalog: toolbar selects and view buttons follow the button corner style; list view groups the card buttons;
+  filter chips evenly spaced on phones.
+- Product page: the estimate shipping popup shows the address fields in a grid and the shipping options as cards;
+  availability, SKU and delivery date share one line.
+- Cart: the discount and gift card codes each have one combined field and button; each preset has one corner style
+  for cards and panels.
+- Pages: one spacing scale for headings, lists and tables in topics, blog posts and accordions; the contact page
+  card has labelled groups; the login page explains guest checkout and registering; blog comments show an initial,
+  the name and the date.
+
+<div class="callout callout--warn">
+<p>Dark mode is on after the update and follows each visitor's device, so visitors with a dark device see the dark look. To keep the store light, untick <strong>Enable dark mode</strong>.</p>
+</div>
+
+Updating from 1.1.6 or earlier: replace the two folders as in
+[Update to a new version](/getting-started/#update-to-a-new-version); the plugin adds its new texts and settings and
+renames the preset the first time the store starts.
+
 ## 1.1.6
 
 An eighth design review, checked on the four [live demos](/live-demos/), one for each preset:

@@ -1,25 +1,25 @@
 # The live demo stores, one per preset, listed on /live-demos/. image: JPEG name under assets/images/.
 - name: Forma Home
   trade: Outdoor furniture and garden
-  preset: Atelier
+  preset: Home
   url: https://nop-forma-demo.papathemes.com/
   image: preset-atelier
-  alt: The Forma Home demo home page with the Atelier preset, a hero slide of a teak sofa on a stone terrace
+  alt: The Forma Home demo home page with the Home preset, a hero slide of a teak sofa on a stone terrace
 - name: Forma Wear
   trade: Clothing
-  preset: Living
-  url: https://nop-forma-living.papathemes.com/
+  preset: Wear
+  url: https://nop-forma-wear.papathemes.com/
   image: preset-living
-  alt: The Forma Wear demo home page with the Living preset, a hero slide of jackets and a sweater on a wooden rail
+  alt: The Forma Wear demo home page with the Wear preset, a hero slide of jackets and a sweater on a wooden rail
 - name: Forma Skin
   trade: Skincare and home fragrance
-  preset: Luma
-  url: https://nop-forma-luma.papathemes.com/
+  preset: Skin
+  url: https://nop-forma-skin.papathemes.com/
   image: preset-luma
-  alt: The Forma Skin demo home page with the Luma preset, a hero slide of soap bars and a sponge with pill-shaped buttons
+  alt: The Forma Skin demo home page with the Skin preset, a hero slide of soap bars and a sponge with pill-shaped buttons
 - name: Forma Jewel
   trade: Jewelry and watches
-  preset: Noble
-  url: https://nop-forma-noble.papathemes.com/
+  preset: Jewel
+  url: https://nop-forma-jewel.papathemes.com/
   image: preset-noble
-  alt: The Forma Jewel demo home page with the Noble preset, a dark header and a hero slide of a gold ring
+  alt: The Forma Jewel demo home page with the Jewel preset, a dark header and a hero slide of a gold ring
