@@ -13,7 +13,7 @@ nopCommerce 5.00.x. See [Getting started]({{ '/getting-started/' | relative_url 
 
 ### I uploaded the package but Forma isn't in the theme list.
 
-Click **Restart application** after uploading, install **Forma theme core** under **Configuration → Local plugins**, restart again, then select **Forma** under **Configuration → Settings → General settings → Store theme**.
+Click **Restart application** after uploading, install **Forma theme core** under **Configuration → Local plugins**, restart again, then select **Forma** under **Default store theme** in **Configuration → Settings → General settings**.
 
 ### Forma looks plain, and the home page has no Forma sections.
 
@@ -41,7 +41,7 @@ On wide screens, items that don't fit on one row move into the **More** dropdown
 
 ### I see the nopCommerce home page blocks under Forma's sections.
 
-Tick **Replace the nopCommerce home page blocks** on the home sections page and click **Save**.
+**Replace the nopCommerce home page blocks** on the home sections page is ticked by default; if it was unticked, tick it and click **Save** next to it. It works only while *Forma theme core* is active under **Configuration → Widgets**. In a multi-store installation, check it with your store selected in the store scope.
 
 ### A slider still shows under Forma's sections.
 
@@ -69,7 +69,7 @@ Card buttons show on devices with a mouse. On touch screens the card opens the p
 
 ### The payment icons don't show in my footer.
 
-They are off by default. Under **Forma theme core → Configure → Footer payment icons**, tick *Show payment icons* and at least one payment method, then save. See [Look and feel](/look-and-feel/#footer-payment-icons).
+They are off by default. Under **Forma theme core → Configure → Footer payment icons**, tick *Show payment icons* and at least one payment method under *Icons*, then click the panel's **Save**. See [Look and feel](/look-and-feel/#footer-payment-icons).
 
 ### Can I change or remove "Theme designed by PapaThemes" in the footer?
 
@@ -80,9 +80,20 @@ for `Forma.Footer.DesignedBy` and edit its value:
 - to reword it, keep `{0}` where the PapaThemes link goes, for example `Design: {0}`;
 - to hide it, set the value to `-` (any text without `{0}` hides the line).
 
-Do this for each language your store uses. Plugin updates keep your value.
+Do this for each language your store uses. Plugin updates keep your value; uninstalling the plugin removes it.
 
 ## Design
+
+### I reworded a Forma text and an update put it back.
+
+A plugin update writes all of Forma's `Forma.` texts again, except `Forma.Footer.DesignedBy`. Reword them again after
+the update. See [Storefront texts]({{ '/look-and-feel/#storefront-texts' | relative_url }}).
+
+### I saved a setting but nothing changed.
+
+Each panel on the Forma settings page below *Color schemes* has its own **Save** button, and saves only that panel.
+In a multi-store installation, check which store is selected in **Multi-store configuration for** at the top of the
+page. See [Look and feel]({{ '/look-and-feel/' | relative_url }}).
 
 ### Can I stop the store from loading Google Fonts?
 

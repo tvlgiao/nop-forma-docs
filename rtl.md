@@ -12,7 +12,7 @@ lead: Forma supports right-to-left languages, such as Arabic and Hebrew.
 The storefront layout mirrors automatically for that language.
 
 <div class="callout">
-<p>A language you add later starts without translated strings for nopCommerce and for Forma. Import its language pack under <strong>Configuration → Languages</strong>.</p>
+<p>Forma adds its texts to the languages your store has when the plugin is installed or updated. A language you add later has none of them yet: under <strong>Configuration → Languages</strong>, click <strong>Edit</strong> on English and <strong>Export resources</strong>, then edit the new language and <strong>Import resources</strong> with that file, and import the nopCommerce language pack for that language after it. Forma's texts are then in English, ready to translate under <strong>String resources</strong>.</p>
 </div>
 
 Home page section texts are translated in the section form: see [Languages]({{ '/home-page/#languages' | relative_url }}).
