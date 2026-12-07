@@ -89,6 +89,9 @@ The header logo is the one uploaded in nopCommerce (**Configuration → Settings
 The logo keeps its proportions: a wide logo reaches the width, a tall one stops at the height. A value outside the
 range is saved as the nearest limit.
 
+For dark mode you can upload a second, light logo in the same panel: **Logo for dark mode**. See
+[The logo in dark mode]({{ '/look-and-feel/#the-logo-in-dark-mode' | relative_url }}).
+
 ## Light/dark switch
 
 From 1.1.7 the header shows a sun/moon button, beside the search button on wide screens, that switches the store
