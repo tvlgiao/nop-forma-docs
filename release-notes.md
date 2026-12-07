@@ -5,6 +5,30 @@ permalink: /release-notes/
 lead: What's new in each version of Forma for nopCommerce.
 ---
 
+## 1.1.10
+
+- [Logo for dark mode](/look-and-feel/#the-logo-in-dark-mode): upload a light version of your logo (per store).
+  Where dark mode turns a light header, footer or mobile menu dark, Forma shows it instead of the inverted regular
+  logo. Leave it empty to keep the inverted logo.
+- Forma theme core settings: saving with one store picked in the store scope no longer fails when Default mode, the
+  fonts, the page width or the color schemes are not overridden for that store.
+
+Updating from 1.1.9: replace the two folders as in [Update to a new version](/getting-started/#update-to-a-new-version);
+the update adds the new setting's texts.
+
+## 1.1.9
+
+- Shop the look: an open product card is no longer covered by the dots that come after it.
+
+Updating from 1.1.8: replace the two folders; no new settings.
+
+## 1.1.8
+
+- Catalog toolbar: the sort, page size and view controls share one compact height, so the toolbar row lines up and
+  takes less room.
+
+Updating from 1.1.7: replace the two folders; no new settings.
+
 ## 1.1.7
 
 Dark mode, logo width settings and a design review of the live demos:

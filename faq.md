@@ -112,5 +112,6 @@ Configure → Color schemes → Light and dark mode**. See [Dark mode]({{ '/look
 ### My logo looks different in dark mode.
 
 nopCommerce keeps one logo, made for a light background, so Forma shows it inverted where dark mode turns the header
-or footer dark. A separate dark-mode logo is planned. See
+or footer dark. From 1.1.10 you can upload a light version instead: **Forma theme core → Configure → Layout → Logo
+for dark mode**. See
 [The logo in dark mode]({{ '/look-and-feel/#the-logo-in-dark-mode' | relative_url }}).

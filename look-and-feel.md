@@ -40,7 +40,7 @@ What a preset sets:
 - **Color schemes**: all six schemes, light and dark colors, and the default color scheme;
 - the product cards' **Sale badge** (see [Card details]({{ '/product-page/#card-details' | relative_url }})).
 
-It keeps **Load fonts from Google Fonts**, both logo widths, the three light and dark mode settings, and every other
+It keeps **Load fonts from Google Fonts**, both logo widths, the logo for dark mode, the three light and dark mode settings, and every other
 panel's settings.
 
 Once you change a value the preset set, the list shows the preset as, for example, **Home (modified)**. Apply the
@@ -79,6 +79,7 @@ Each preset on its own [live demo store]({{ '/live-demos/' | relative_url }}):
 | Page margin (px) | The minimum space at the page edges, from 0 to 80. |
 | Logo width (px) | The largest width of the header logo on wide screens. See [Logo width]({{ '/header-and-menu/#logo-width' | relative_url }}). |
 | Logo width on mobile (px) | The same on phones and tablets. |
+| Logo for dark mode | A light version of your logo, shown where dark mode turns the header, mobile menu or footer dark. See [The logo in dark mode](#the-logo-in-dark-mode). |
 
 ## Buttons
 
@@ -136,10 +137,26 @@ the light ones; applying a preset sets them too. Stores saved before 1.1.7 use t
 
 ### The logo in dark mode
 
+**Forma theme core → Configure → Layout → Logo for dark mode** (from 1.1.10)
+
 nopCommerce stores one logo, made for a light background. Where dark mode turns a light header, mobile menu or
-footer dark, Forma shows the logo inverted (hues kept) so a dark logo stays visible. Check your logo in dark
-mode; a logo with photos or many colors may look better with dark mode off. A separate logo for dark mode is planned
-for a later version.
+footer dark, Forma needs a logo that shows on the dark background:
+
+- **Logo for dark mode set**: Forma shows that picture there instead of the regular logo. Upload a light version of
+  your logo (for example white text on a transparent background).
+- **Left empty**: Forma shows the regular logo inverted (hues kept), as before 1.1.10. Check how it looks; a logo
+  with photos or many colors usually needs its own dark version.
+
+Tips:
+
+- Give the dark logo the same shape (width to height) as the regular one, so the header keeps its height when a
+  visitor switches mode. Both follow the [logo width]({{ '/header-and-menu/#logo-width' | relative_url }}) settings.
+- The picture preview in the admin sits on a white background, so a white logo is hard to see there. Check it on the
+  store with the light/dark switch.
+- Like the other Forma settings it can differ per store: pick the store in the store scope and tick its override
+  box. See [Multi-store]({{ '/multi-store/' | relative_url }}).
+- A scheme that is dark in light mode too (for example the Jewel header) shows the regular logo in both modes, so the
+  regular logo should suit that header.
 
 ## Footer payment icons
 
