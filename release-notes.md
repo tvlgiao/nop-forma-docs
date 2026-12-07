@@ -5,6 +5,18 @@ permalink: /release-notes/
 lead: What's new in each version of Forma for nopCommerce.
 ---
 
+## 1.1.11
+
+- [Logo for dark mode](/look-and-feel/#the-logo-in-dark-mode): with **Default mode** set to Dark, the dark logo loads
+  with the page, since most visitors see it first.
+- Product page: the Description, Specifications and info block titles are marked up as headings, so search engines
+  and screen readers read the page in order. They look as before.
+- Quick view: the quantity and **Add to cart** row stays at the bottom of the quick view on narrow windows too, not
+  only on phones.
+
+Updating from 1.1.10: replace the two folders as in [Update to a new version](/getting-started/#update-to-a-new-version);
+no new settings.
+
 ## 1.1.10
 
 - [Logo for dark mode](/look-and-feel/#the-logo-in-dark-mode): upload a light version of your logo (per store).
