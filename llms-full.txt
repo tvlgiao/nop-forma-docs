@@ -1,0 +1,1126 @@
+# Forma for nopCommerce: full documentation
+
+> Forma is an editorial storefront theme for nopCommerce 5.00 by PapaThemes, with four presets (Home, Wear, Skin, Jewel), dark mode and a home page builder. Product page: https://papathemes.com/forma-nopcommerce-theme/
+
+## Forma for nopCommerce — Documentation
+
+URL: https://nop-forma.papathemes.com/
+
+Everything you need to install, set up and get support for Forma, a nopCommerce 5.00 theme by PapaThemes.
+
+Forma is an editorial storefront theme for nopCommerce 5.00. It comes as one package with two parts:
+
+- the **Forma theme**: the storefront views, styles and scripts;
+- the **Forma theme core** plugin: where you set fonts, colors and layout, and build the home page. No code needed.
+
+[Screenshot: The Forma Home demo store home page: an announcement bar, a header with the main menu and the light/dark switch, and a full-width hero slide of a teak sofa on a terrace]
+
+- Live demos: Four demo stores, one for each preset.
+- Getting started: Requirements, installing the ZIP package and choosing the theme.
+- Look and feel: Presets, typography, layout, buttons, color schemes, dark mode and footer payment icons.
+- Header and menu: The main menu, the mega menu, search, the logo, the light/dark switch, the announcement bar and the mobile tab bar.
+- Home page sections: Every section type, its settings, order and translations.
+- Product cards and product page: Hover picture, quick view, sticky add to cart and the cart drawer.
+- Multi-store: Different settings and home pages per store.
+- FAQ: Quick answers to common questions.
+- Support: How to contact PapaThemes.
+
+### Live demos
+
+Forma runs on four demo stores, one for each preset: outdoor furniture, clothing, skincare and jewelry. Open them from [Live demos](https://nop-forma.papathemes.com/live-demos/).
+
+[Screenshot: The Forma Home demo home page on a phone: the announcement bar, the header, the hero slide and the bottom tab bar]
+
+### Need help?
+
+Start with the [FAQ](https://nop-forma.papathemes.com/faq/). If your question isn't answered there, [contact PapaThemes](https://papathemes.com/contact-us/). See [Support](https://nop-forma.papathemes.com/support/) for what to include.
+
+## Live demos
+
+URL: https://nop-forma.papathemes.com/live-demos/
+
+Four demo stores, one for each Forma preset.
+
+- Forma Home: Outdoor furniture and garden, preset Home, https://nop-forma-demo.papathemes.com/
+- Forma Wear: Clothing, preset Wear, https://nop-forma-wear.papathemes.com/
+- Forma Skin: Skincare and home fragrance, preset Skin, https://nop-forma-skin.papathemes.com/
+- Forma Jewel: Jewelry and watches, preset Jewel, https://nop-forma-jewel.papathemes.com/
+
+All four stores are one nopCommerce multi-store installation running Forma 1.1.11. Their data resets every night at 03:17 UTC.
+
+    Preset: 
+  
+  
+
+To see how each preset is set, read [Presets](https://nop-forma.papathemes.com/look-and-feel/#presets).
+
+## Getting started
+
+URL: https://nop-forma.papathemes.com/getting-started/
+
+Install Forma from the ZIP package and make it your store's theme.
+
+### Requirements
+
+- nopCommerce **5.00.x**, which runs on .NET 10.
+- One package works for every store of a multi-store installation.
+
+The package holds two folders and a list of them (`uploadedItems.json`): the theme, `Themes/Forma`, and the plugin,
+`Plugins/Misc.FormaCore` (system name `Misc.FormaCore`). nopCommerce unpacks both in one upload.
+
+### Install the package
+
+1. In the admin area, go to **Configuration → Local plugins** and click **Upload plugin or theme**. Choose the package `Forma-nopCommerce-5.00-v….zip`. Don't unzip it first.
+2. Click **Restart application** at the top of the page, or restart the site. The plugin appears in the list as **Forma theme core**.
+3. Click **Install** next to *Forma theme core*, then restart the application again.
+
+Installing the plugin also adds Forma theme core to Configuration → Widgets and makes it active. Leave it active: it renders Forma's design settings and the home page sections.
+
+### Choose the theme
+
+1. Go to **Configuration → Settings → General settings**.
+2. In the *Common* panel, under **Default store theme**, select **Forma**.
+3. Click **Save**.
+
+Open your store: it now uses Forma, with the **Home** preset and a starting home page (hero slideshow, product grid,
+category grid). In a multi-store installation, choose the theme for each store: see [Multi-store](https://nop-forma.papathemes.com/multi-store/).
+
+#### Demo content
+
+The [live demos](https://nop-forma.papathemes.com/live-demos/) show Forma with their own products, pictures, menus and home page
+sections. The package does not include that demo content: a new install starts with your own catalog and the three
+starting sections above.
+
+### Update to a new version
+
+nopCommerce does not upload a theme over one that is already there ("A theme with 'Forma' system name is already defined"), so an update replaces the files instead. Your settings, presets and home page sections are kept: they live in the database.
+
+1. Back up the site folder and the database.
+2. Stop the site (in IIS, stop the site or its application pool; elsewhere, stop the service or container).
+3. Delete the folders `Themes/Forma` and `Plugins/Misc.FormaCore`, then copy the same two folders from the new package in their place. If you keep a copy of the old plugin folder, keep it outside `Plugins`: a second copy inside it stops nopCommerce from starting ("A plugin with 'Misc.FormaCore' system name is already defined").
+4. Start the site. On its first start the plugin adds the texts of the new version; your settings and home page sections stay as they were. The first page loads take a few seconds longer while nopCommerce makes the new picture sizes.
+
+The [release notes](https://nop-forma.papathemes.com/release-notes/) list what each version adds, and which new features are on by default.
+
+Do not uninstall Forma theme core to update it: uninstalling deletes its settings and home sections.
+
+### Next steps
+
+- Pick a preset and set your fonts and colors: [Look and feel](https://nop-forma.papathemes.com/look-and-feel/).
+- Set up the main menu and the mega menu: [Header and menu](https://nop-forma.papathemes.com/header-and-menu/).
+- Build your home page: [Home page sections](https://nop-forma.papathemes.com/home-page/).
+
+The plugin stores its settings per store. If you run more than one store, see [Multi-store](https://nop-forma.papathemes.com/multi-store/).
+
+## Look and feel
+
+URL: https://nop-forma.papathemes.com/look-and-feel/
+
+Set Forma's presets, fonts, page width, buttons, color schemes and dark mode, without code.
+
+All of these settings are on one page: **Configuration → Local plugins → Forma theme core → Configure**.
+
+[Screenshot: The Forma theme core configuration page in the nopCommerce admin: the store scope selector, the Home page sections panel and the Presets panel with Home (modified) selected]
+
+Changes show on the storefront as soon as you click **Save**. The page has several **Save** buttons: the one under
+*Color schemes* saves Typography, Layout, Buttons and Color schemes; each panel below it (Announcement bar, Mobile
+bottom navigation, Footer payment icons, Cart drawer, the product page panels, Product cards, Product options and
+Search) has its own **Save** and saves only that panel.
+
+A number outside its range is saved as the nearest limit, except in *Seconds per message* (announcement bar) and
+*Number of products* (recently viewed): there Forma shows a message and saves nothing from that panel.
+
+### Presets
+
+A preset is a complete look in one click: fonts, buttons, layout and every color scheme. Forma has four presets: **Home** (the default on a new install), **Wear**, **Skin** and **Jewel**, each named after its [live demo store](https://nop-forma.papathemes.com/live-demos/).
+
+Before 1.1.7 the presets were named Atelier (now Home), Living (now Wear), Luma (now Skin) and Noble (now Jewel). Updating to 1.1.7 renames the preset saved for each store; nothing else changes.
+
+1. Under **Presets**, choose a preset.
+2. Click **Apply preset**.
+
+Applying a preset replaces your fonts, buttons, layout and every color scheme with the preset's values, and cannot be undone: Forma asks you to confirm first. Note any values you want to keep before you apply one.
+
+What a preset sets:
+
+- **Typography**: heading font, body font, heading size scale, heading letter spacing and body line height;
+- **Layout**: page width and page margin;
+- **Buttons**: every button setting;
+- **Color schemes**: all six schemes, light and dark colors, and the default color scheme;
+- the product cards' **Sale badge** (see [Card details](https://nop-forma.papathemes.com/product-page/#card-details)).
+
+It keeps **Load fonts from Google Fonts**, both logo widths, the logo for dark mode, the three light and dark mode settings, and every other
+panel's settings.
+
+Once you change a value the preset set, the list shows the preset as, for example, **Home (modified)**. Apply the
+preset again to go back to its values.
+
+In a multi-store installation, applying a preset with a store selected in the store scope gives that store its own
+value for every setting in Typography, Layout, Buttons and Color schemes (the ones the preset does not set keep their
+current value, now stored for that store). See [Multi-store](https://nop-forma.papathemes.com/multi-store/).
+
+Each preset on its own [live demo store](https://nop-forma.papathemes.com/live-demos/):
+
+[Screenshot: The Forma Home demo with the Home preset: Playfair Display headings, square dark buttons in capitals on a warm light background]
+
+[Screenshot: The Forma Wear demo with the Wear preset: Cormorant headings, slightly rounded buttons in capitals on a near-white background]
+
+[Screenshot: The Forma Skin demo with the Skin preset: Lora headings, pill-shaped buttons in sentence case on a soft pink-white background]
+
+[Screenshot: The Forma Jewel demo with the Jewel preset: DM Serif Display headings in white on a dark header and dark text box]
+
+### Typography
+
+| Setting | What it does |
+| --- | --- |
+| Heading font | Font family for headings. The list holds 18 Google Fonts families: Playfair Display, Cormorant, Cormorant Garamond, Lora, DM Serif Display, Libre Baskerville, EB Garamond, Fraunces, Merriweather, Source Sans 3, DM Sans, Manrope, Inter, Jost, Work Sans, Nunito Sans, Montserrat and Outfit. |
+| Body font | Font family for body text, from the same list. |
+| Load fonts from Google Fonts | On by default. Untick it when the store must not contact Google (GDPR) or you self-host the fonts. Pages then use the fonts' system fallbacks. |
+| Heading letter spacing | In hundredths of an em, from -5 to 10. |
+| Body line height | From 1.0 to 2.4. |
+| Heading size scale (%) | Makes every heading larger or smaller, from 80 to 150. |
+
+### Layout
+
+| Setting | What it does |
+| --- | --- |
+| Page width | The maximum content width, in rem or px, for example `90rem` or `1320px`. |
+| Page margin (px) | The minimum space at the page edges, from 0 to 80. |
+| Logo width (px) | The largest width of the header logo on wide screens. See [Logo width](https://nop-forma.papathemes.com/header-and-menu/#logo-width). |
+| Logo width on mobile (px) | The same on phones and tablets. |
+| Logo for dark mode | A light version of your logo, shown where dark mode turns the header, mobile menu or footer dark. See [The logo in dark mode](#the-logo-in-dark-mode). |
+
+### Buttons
+
+| Setting | What it does |
+| --- | --- |
+| Button corner radius (px) | From 0 (square buttons) to 40 (pill buttons). Toolbar selects, view buttons, cards and panels follow it too. |
+| Button vertical padding (px) | From 0 to 40. |
+| Button horizontal padding (px) | From 0 to 80. |
+| Button font size | `sm`, `base` or `md`. |
+| Uppercase buttons | Shows button labels in capitals. |
+| Button letter spacing | In hundredths of an em, from 0 to 30. |
+
+### Color schemes
+
+Forma has six color schemes. Each scheme has these colors:
+
+- Background
+- Surface
+- Text
+- Secondary text
+- Border
+- Accent and Accent hover
+- Button, Button text and Outline button
+
+Colors are hex values, such as `#1a1a1a`. The presets' schemes meet WCAG AA contrast. If an accent color is too light
+(or too dark) for links on the scheme's background, or for the button text on the cart and wishlist count badges, the
+Configure page highlights it and shows a warning under the color schemes with the contrast ratio (text needs at least
+4.5:1).
+
+**Default color scheme** is the scheme that colors the header, the footer and every page outside the home page sections. Each [home page section](https://nop-forma.papathemes.com/home-page/) and the [announcement bar](https://nop-forma.papathemes.com/header-and-menu/#announcement-bar) pick their own scheme.
+
+The schemes are named `scheme-1` to `scheme-6` in every list that offers them. In a multi-store installation, tick
+**Override color schemes for this store** to give a store its own schemes.
+
+### Dark mode
+
+**Forma theme core → Configure → Color schemes → Light and dark mode**
+
+From 1.1.7 Forma has a dark look. Each color scheme has a dark palette, and each preset sets its own.
+
+| Setting | What it does |
+| --- | --- |
+| Enable dark mode | On by default. Turned off, the store is always light: no dark colors, no light/dark switch, and a visitor's earlier choice is ignored. |
+| Default mode | The mode visitors see first: **System** (the default) follows the visitor's device setting; **Dark** or **Light** fixes it. |
+| Show the light/dark switch to visitors | On by default. Adds a sun/moon button to the header and a *Theme* row to the mobile menu. A visitor's choice is remembered on their device. Turned off, every visitor sees the default mode. |
+
+With System as the default, visitors whose phone or computer is set to dark see the dark look as soon as you update to 1.1.7. To keep the store light, untick Enable dark mode.
+
+#### Dark colors
+
+With dark mode on, a **Dark mode** table under the color schemes holds each scheme's dark colors. Change them like
+the light ones; applying a preset sets them too. Stores saved before 1.1.7 use their preset's dark palette.
+
+#### The logo in dark mode
+
+**Forma theme core → Configure → Layout → Logo for dark mode** (from 1.1.10)
+
+nopCommerce stores one logo, made for a light background. Where dark mode turns a light header, mobile menu or
+footer dark, Forma needs a logo that shows on the dark background:
+
+- **Logo for dark mode set**: Forma shows that picture there instead of the regular logo. Upload a light version of
+  your logo (for example white text on a transparent background).
+- **Left empty**: Forma shows the regular logo inverted (hues kept), as before 1.1.10. Check how it looks; a logo
+  with photos or many colors usually needs its own dark version.
+
+Tips:
+
+- Give the dark logo the same shape (width to height) as the regular one, so the header keeps its height when a
+  visitor switches mode. Both follow the [logo width](https://nop-forma.papathemes.com/header-and-menu/#logo-width) settings.
+- The picture preview in the admin sits on a white background, so a white logo is hard to see there. Check it on the
+  store with the light/dark switch.
+- Like the other Forma settings it can differ per store: pick the store in the store scope and tick its override
+  box. See [Multi-store](https://nop-forma.papathemes.com/multi-store/).
+- A scheme that is dark in light mode too (for example the Jewel header) shows the regular logo in both modes, so the
+  regular logo should suit that header.
+
+### Footer payment icons
+
+**Forma theme core → Configure → Footer payment icons** (off by default)
+
+Tick **Show payment icons**, then under **Icons** tick the methods your store takes: Visa, Mastercard, American
+Express, Discover, Diners Club, JCB, Maestro, UnionPay, PayPal, Apple Pay and Google Pay (Visa, Mastercard, American
+Express, PayPal, Apple Pay and Google Pay are ticked at first). Click the panel's **Save**. They show as their brand
+marks in the footer's bottom bar. nopCommerce cannot tell which cards your payment plugins accept, so pick only the
+ones they really do.
+
+The icons show in the order of the list above.
+
+The icons are from [activemerchant/payment_icons](https://github.com/activemerchant/payment_icons) (MIT licence,
+copyright Shopify Inc.); the licence is in `Plugins/Misc.FormaCore/PaymentIcons/LICENSE`. The marks belong to their
+owners and show only that your store takes those payment methods.
+
+### Storefront texts
+
+Forma's storefront words are locale resources whose names start with `Forma.`, for example `Forma.Badge.Sale`
+(*Sale*), `Forma.Cart.Title` (*Your cart*) and `Forma.Footer.DesignedBy` (*Theme designed by {0}*). Change them under
+**Configuration → Languages**: click **Edit** on a language, open **String resources** and search for the name.
+
+A plugin update writes Forma's resources again, so it resets any Forma. text you reworded, except
+Forma.Footer.DesignedBy, which updates keep. Note your changes before you update. See
+the footer credit.
+
+## Header and menu
+
+URL: https://nop-forma.papathemes.com/header-and-menu/
+
+Forma's header menu is nopCommerce's own main menu. Add a mega menu, an announcement bar above the header and a tab bar on phones, and set the logo width.
+
+[Screenshot: The Forma header with the Outdoor Furniture mega menu open: Outdoor Lounge, Outdoor Dining and Loungers and Hammocks columns, each with a picture and four products, the category picture on the right and a Shop all Outdoor Furniture link]
+
+### The main menu
+
+The header menu is nopCommerce's own menu, under **Content management → Menus** (menu type *Main menu*).
+
+Forma shows the **first published** main menu. A store installed with sample data has two main menus:
+
+- *Categories*: published;
+- *Menu*: unpublished.
+
+To use your own menu, publish *Menu* and unpublish *Categories*.
+
+[Screenshot: Editing the main menu named Menu in the nopCommerce admin: menu type Main menu, Published ticked, and its menu items]
+
+#### Menu items
+
+- Add categories, pages or links as menu items. *Display order* sets their position.
+- A top item with child menu items opens a **dropdown**. When the top item has a link, the dropdown starts with a *View all …* link to it.
+- A child item with its own child items opens a second-level list beside the dropdown.
+
+### Mega menu
+
+A mega menu shows a category's subcategories as columns, each with the subcategory's picture.
+
+1. Open your main menu under **Content management → Menus**.
+2. Add a menu item of type *Category* (or edit one) for the parent category, for example *Furniture*.
+3. Set **Template** to **Grid**.
+4. Don't add child menu items to it.
+5. Save.
+
+[Screenshot: Editing a category menu item in the nopCommerce admin, with Template set to Grid]
+
+In the mega menu:
+
+- each subcategory becomes a column, with its picture;
+- the subcategories' own subcategories are listed under each column; a subcategory without subcategories lists up to
+  four of its products instead;
+- when the parent category has a picture, it shows on the right of the menu, linked to the category;
+- a *Shop all …* link at the bottom opens the parent category;
+- **Number of elements per row** on the menu item sets how many columns a row holds (3 when it is empty, up to 6, and
+  never more than there are subcategories);
+- nopCommerce's **Maximum number of elements** and **Number of subcategories per category item** on the menu item
+  limit how many columns and how many links per column it shows.
+
+When the item has child menu items, nopCommerce shows them as a dropdown instead of a mega menu. Remove the child items to get the mega menu.
+
+### The More menu
+
+On screens 1024 px wide and up, the menu stays on one row. Top items that don't fit move into a **More** dropdown at the end of the menu. Nothing needs to be set: Forma checks again when the window is resized.
+
+### On phones and tablets
+
+On screens under 1024 px wide, the same menu opens in a side drawer from the menu button. Below the menu the drawer
+holds the *Theme* switch (see [Light/dark switch](#lightdark-switch)), the account, wishlist and cart links, the
+footer links and the social links.
+
+[Screenshot: The Forma menu drawer open on a phone: the main menu items, a Theme switch, Log in, Wishlist and Shopping cart rows, and the footer links]
+
+### Search
+
+When product search is on (**Configuration → Settings → Catalog settings → Search enabled**), the search icon in the header opens a search dialog. It uses nopCommerce's own search box, so search autocomplete works as set in **Catalog settings**. Suggestions show each product's picture and price.
+
+**Search in product descriptions** (Forma theme core → Configure → *Search*, on by default): a search also matches the short and full descriptions, not only product names, in the header search, its suggestions and the search page. The advanced search on the search page keeps its own setting.
+
+[Screenshot: The Forma search dialog open over the home page, with four product suggestions for the word chair, each with a picture and a price, and a View all results link]
+
+### Logo width
+
+**Forma theme core → Configure → Layout**
+
+The header logo is the one uploaded in nopCommerce (**Configuration → Settings → General settings**, *Common* panel,
+**Logo**). Two settings set how wide it may be:
+
+| Setting | What it does |
+| --- | --- |
+| Logo width (px) | The largest width of the logo on screens 1024 px wide and up, from 60 to 400 (default 130). The logo is at most 40 px tall. |
+| Logo width on mobile (px) | The largest width on screens under 1024 px wide, from 60 to 300 (default 148). The logo is at most 32 px tall. |
+
+The logo keeps its proportions: a wide logo reaches the width, a tall one stops at the height. A value outside the
+range is saved as the nearest limit.
+
+For dark mode you can upload a second, light logo in the same panel: **Logo for dark mode**. See
+[The logo in dark mode](https://nop-forma.papathemes.com/look-and-feel/#the-logo-in-dark-mode).
+
+### Light/dark switch
+
+From 1.1.7 the header shows a sun/moon button, beside the search button on wide screens, that switches the store
+between light and dark; on phones and tablets the menu drawer has a *Theme* row instead. Both are on by default. They
+show only while **Enable dark mode** and **Show the light/dark switch to visitors** are both ticked; see
+[Dark mode](https://nop-forma.papathemes.com/look-and-feel/#dark-mode).
+
+### Announcement bar
+
+**Forma theme core → Configure → Announcement bar** (off by default)
+
+Up to three short messages at the very top of every page, such as a delivery offer. Tick **Show the announcement bar**,
+fill in the messages and click the panel's **Save**.
+
+- **Message 1** to **Message 3**: each has a **Text** (up to 200 characters) and an optional **Link**: a page of your
+  store (`/shipping-returns`) or a full http(s) address. A message left empty is not shown. Each message can be
+  translated per language.
+- **Color scheme**: one of your color schemes (`scheme-4` at first); the bar uses its surface color.
+- **Rotate messages** (on at first) and **Seconds per message** (3 to 10, 5 at first): with more than one message,
+  the next one shows by itself; shoppers can pause it. A value outside 3 to 10 is refused with a message, and nothing
+  in the panel is saved.
+- **Shoppers can close it** (on at first): a close button; the bar stays closed in that browser until the messages
+  change.
+- With a store selected in the store scope, tick **Messages for this store** to give that store its own messages.
+
+### Mobile bottom navigation
+
+**Forma theme core → Configure → Mobile bottom navigation** (on by default)
+
+On screens narrower than 750 pixels, a tab bar stays at the bottom of the page: **Home**, **Search**, **Cart** (with
+the number of items) and **Account**. **Hide while scrolling down** (on by default) slides it away while shoppers
+scroll down and brings it back when they scroll up. Untick **Show on phones** to remove it. On a product page the
+bar gives way to the [sticky add to cart](https://nop-forma.papathemes.com/product-page/#sticky-add-to-cart) bar while that
+one shows.
+
+## Home page sections
+
+URL: https://nop-forma.papathemes.com/home-page/
+
+Build the home page from sections. Add, edit, reorder and hide them in the admin area.
+
+Go to **Configuration → Local plugins → Forma theme core → Configure** and click **Edit home page sections**.
+
+[Screenshot: The Forma home page sections list in the nopCommerce admin: the store scope selector, the Replace the nopCommerce home page blocks box, and each section's type, heading, display order, Shown status and Hide, Edit and Delete buttons]
+
+### Replace the nopCommerce home page blocks
+
+**Replace the nopCommerce home page blocks** is ticked by default: it hides nopCommerce's own home page text,
+categories, featured products and bestsellers, so only Forma's sections show. Untick it and click **Save** next to it
+to show those blocks under Forma's sections. It works only while *Forma theme core* is active under
+**Configuration → Widgets**; in a multi-store installation each store can override it.
+
+Forma's sections render in the `home_page_top` widget zone. Widgets placed in the home
+page zones still show. If your store was installed with sample data, its **Swiper** slider (also in `home_page_top`)
+shows under Forma's sections. Turn it off in **Configuration → Widgets** when Forma's hero replaces it.
+
+### Add, order and hide sections
+
+- **Add a section**: below the list, choose a section type and click **Add section**. There are eleven types, listed
+  under [Section types](#section-types).
+- **Edit a section**: click **Edit** to set its content and display order.
+- **Display order**: sections show by display order, lowest first, like categories and products in nopCommerce.
+- **Status** and **Hide / Show**: the badge says whether a section is on the home page; click **Hide** to take it off or **Show** to bring it back. A hidden section keeps its settings.
+- **Delete**: removes the section and its settings. To keep the settings, hide the section instead.
+
+[Screenshot: Editing a Hero slideshow section in the nopCommerce admin: the General panel with height, height on phones and autoplay, and the first slide's picture]
+
+Click **Save** to go back to the list, or **Save and Continue Edit** to stay on the form. Numbers outside their range
+are saved as the nearest limit.
+
+### Settings every section has
+
+| Setting | What it does |
+| --- | --- |
+| Show on the home page | Untick it to hide the section. Hidden sections keep their settings. |
+| Display order | The section's position on the home page; the lowest shows first. A new section goes last. |
+| Color scheme | One of the six [color schemes](https://nop-forma.papathemes.com/look-and-feel/#color-schemes). |
+| Top padding (px), Bottom padding (px) | Space above and below the section on desktop, from 0 to 200 (64 for a new section). Tablets and phones use less. |
+
+Every section except the hero slideshow also has a heading area:
+
+| Setting | What it does |
+| --- | --- |
+| Eyebrow | A short label above the heading. |
+| Heading | The section heading. |
+| Subheading | One line under the heading (sections without a Text field, and Rich text). |
+| Text | Rich text (Rich text, Image with text and Newsletter). |
+| Button label, Button link | Leave the label empty for no button (Product grid, Rich text, Image with text). The Newsletter section has a button label only: its button submits the form. |
+| Text alignment | Left, center (the default) or right. |
+
+### Section types
+
+#### Hero slideshow
+
+Full-width slides with text on a picture.
+
+[Screenshot: A hero slide of a teak sofa on a stone terrace with the heading Made to live outside, two buttons and slide controls]
+
+- **Slides**: each slide has a **Picture**, an **Eyebrow** (short label above the heading), a **Heading**, **Text**,
+  two buttons (**Button label** and **Button link**, **Second button label** and **Second button link**; leave a label
+  empty for no button), a **Text position** (top, center or bottom; left, center or right), a **Text alignment**, a
+  **Color scheme** (*Same as the section*, or one of the six) and a **Text box opacity (%)** from 0 (none) to 100
+  (70 for a new slide). Use **Add slide** and **Remove slide** to manage slides.
+- **Height**: Small, Medium, Large (the default), or Picture proportions.
+- **Height on phones**: the same choices, or *Same as desktop* (the default), so a tall desktop hero can stay compact
+  on phones (screens narrower than 640 px).
+- **Play automatically** (on by default): moves to the next slide by itself; shoppers can pause it. **Seconds per
+  slide** sets the speed, from 3 to 20 (6 by default).
+
+Upload hero pictures at least 2000 pixels wide.
+
+#### Product grid or carousel
+
+[Screenshot: A product grid section with the heading Pieces for the season and two rows of four product cards, some with a Sale badge]
+
+- **Products** come from one of:
+  - *Shown on home page (product setting)* (the default): the products with *Show on home page* ticked;
+  - *Marked as new*: the products with *Mark as new* ticked;
+  - *Bestsellers*;
+  - *From a category*: choose the **Category**. When **Include products from subcategories** is on in
+    **Configuration → Settings → Catalog settings**, the section shows the subcategories' products too.
+- **Number of products**: from 1 to 24 (8 by default).
+- **Columns on desktop**: from 2 to 5 (4 by default).
+- **Layout**: *Grid*, or *Carousel*: one row that scrolls sideways, with arrows and a progress bar on computers, swipe on phones and tablets, and the arrow keys on a keyboard.
+
+#### Category grid
+
+[Screenshot: A category grid section with the heading Shop the garden and eight category tiles, each a photo with the category name]
+
+- **Categories**: the categories you choose, in the order you choose them.
+- Leave it empty to show the categories marked *Show on home page*.
+
+#### Image with text
+
+A picture beside a heading, rich text and a link.
+
+[Screenshot: An image with text section: a photo of terracotta pots on a potting bench on the left, the heading Tested in our own yard, text and a link on the right]
+
+- **Picture**: the section's picture.
+- **Picture position**: left (the default) or right of the text on wide screens.
+
+#### Rich text
+
+A heading and rich text, centered or aligned left or right.
+
+#### Testimonials
+
+Customer quotes.
+
+[Screenshot: A testimonials section with the heading What customers say and three quote cards with star ratings and author names]
+
+- Use **Add testimonial** to add one. Each testimonial has a **Quote**, an **Author**, a **Rating** (0 to 5 stars, 5 for a new one) and an optional **Photo**. Quotes left empty aren't shown.
+- **Show stars** (on by default): shows each quote's star rating.
+
+#### Logo list
+
+Brand logos.
+
+[Screenshot: A logo list section with the heading Our makers and six brand logos in gray]
+
+- **Layout**: *Grid* (the default), or *Scrolling row*: a row that scrolls on its own.
+- Use **Add logo** to add one. Each logo has a **Logo** picture (a transparent PNG works best), a **Brand name** (read by screen readers instead of the image) and an optional **Link**.
+- **Logo height (px)**: the largest logo height, from 24 to 160 (60 by default).
+- **Grayscale logos** (on by default): shows logos in gray, in color on hover.
+
+#### Newsletter
+
+Subscribes visitors to your store's newsletter: the same list as the footer box.
+
+[Screenshot: A newsletter section: the heading Letters from the yard and a line of text on the left, an email field, a Subscribe button and a note on the right]
+
+- **Layout**: *Text beside the form* (the default), or *Centered*.
+- **Note under the form**: plain text, for example a privacy note.
+
+If your store asks for a captcha to subscribe, the section shows its text without the form, and the footer box takes the subscription.
+
+#### Shop the look
+
+A room picture with up to 5 dots, each linked to a product. A click (or tap) on a dot opens a card with the product's picture, price and a link to it; on phones and tablets the card opens at the bottom of the screen.
+
+1. Choose the section **Picture** (at least 1800 pixels across), then click **Save and Continue Edit**: the form shows the picture with numbered dots.
+2. Click **Add dot** for each product (up to 5). For each dot, type at least three letters of a product name in **Product** and pick it from the list.
+3. To place a dot, click its *Place on the picture* button, then click the spot on the picture. **Across (%)** and **Down (%)** fill in; you can also type them (0 is the left or top edge, 100 the right or bottom edge).
+
+The card opens beside a dot near the left or right edge of the picture, above a dot low on it, and below the others. A dot without a product, or with a product shoppers cannot see, is not shown.
+
+#### Trust strip
+
+Up to 4 short promises (delivery, returns, quality…). Use **Add item** to add one. Each item has an **Icon** (Parcel, Delivery truck, Returns, Shield, Lock, Star, Heart, Leaf, Clock, Phone, Check mark, or *No icon*), a **Title** and a line of **Text**, translatable per language.
+
+#### Video
+
+A poster picture with a play button; the video opens in a window over the page. Paste the video's address in **Video link**:
+
+- YouTube: `https://www.youtube.com/watch?v=…`, `https://youtu.be/…`, or a Shorts, live or embed link;
+- Vimeo: `https://vimeo.com/…` or a `player.vimeo.com` link;
+- a file: an `.mp4`, `.webm` or `.m4v` file on your store (`/files/clip.mp4`) or at an http(s) address.
+
+Any other address is refused with a warning and the section is not shown. YouTube plays from its privacy-enhanced (no-cookie) address and Vimeo without tracking; nothing loads from either site until a visitor presses play.
+
+- **Proportions**: the shape of the poster and the player: 16:9 (the default), 4:3, 1:1 (square) or 9:16 (portrait).
+- The section **Picture** is the poster, shown until the video plays.
+
+### Languages
+
+When your store has more than one language, the section form shows a **Standard** tab and one tab per language for every text, also inside slides, testimonials and logos. Leave a translation empty to use the standard text.
+
+Forma adds its texts to the languages your store has when the plugin is installed or updated. A language you add later has none of them yet: under Configuration → Languages, click Edit on English and Export resources, then edit the new language and Import resources with that file, and import the nopCommerce language pack for that language after it. Forma's texts are then in English, ready to translate under String resources.
+
+### Several stores
+
+In a multi-store installation, each store can have its own section list. See [Multi-store](https://nop-forma.papathemes.com/multi-store/).
+
+## Product cards and product page
+
+URL: https://nop-forma.papathemes.com/product-page/
+
+What Forma adds to product cards, the product page and the cart, and the settings that shape them.
+
+### Category pages
+
+Category pages show products as a grid or a list. Shoppers switch with the buttons above the products, beside *Sort by* and the number of products; the selects and view buttons follow your [button corner radius](https://nop-forma.papathemes.com/look-and-feel/#buttons). In list view each product's price and buttons sit in one group on the right. On screens under 1024 px wide the filters open in a drawer from the *Filters* button; the chosen filters show as chips above the products, with *Clear all*.
+
+[Screenshot: The Outdoor Lounge category page in grid view: price and attribute filters on the left and four product cards]
+[Screenshot: The Outdoor Lounge category page in list view: one product per row with its manufacturer, rating and swatches, then its price, wishlist, compare, quick view and Add to cart buttons]
+
+### Product cards
+
+#### Second picture on hover
+
+Cards show a product's second picture when the pointer is over the card, for every product that has at least two pictures. No setting is needed: add a second picture to the product.
+
+#### Quick view and quick add
+
+On devices with a mouse, buttons appear on the card's picture on hover:
+
+- **Add to cart**, unless the product's buy button is disabled;
+- **Quick view**: opens the product in a window, with its pictures, price, options and *Add to cart*, and a *View full details* link;
+- **Add to wishlist** and **Add to compare list**, when those features are on in your store.
+
+On touch screens these buttons are hidden and the card links to the product page. In list view the buttons are always shown.
+
+[Screenshot: Product cards on a category page; the first card shows its second picture, wishlist and compare buttons at the top and Add to cart and Quick view at the bottom]
+
+[Screenshot: The quick view window for the Tidal Teak Three-Seat Sofa, with its pictures, rating, price, cushion color swatches, quantity, an Add to cart button and a View full details link]
+
+#### Card details
+
+**Forma theme core → Configure → Product cards**
+
+These apply to the product cards of category, search and home pages.
+
+- **Show the manufacturer** (on by default): the product's first manufacturer, above its name.
+- **Sale badge**: *Sale* (the word, the default) or *Percentage saved (-15%)*. Applying a preset sets this
+  too: *Sale* for Home and Jewel, the percentage for Wear and Skin.
+- **Show color swatches** (on by default): the colors of the product's first *Color squares* attribute under the
+  price, up to four, then the number of others.
+
+Products nobody can buy (out of stock without back orders, or no longer available) always show a *Sold out* badge.
+
+### Product page
+
+[Screenshot: The Tidal Teak Lounge Chair product page: the picture gallery on the left; the manufacturer, name, price, cushion color swatches, Add to cart, the trust row, Wishlist, Compare and Email buttons and the Description block on the right]
+
+#### Product options
+
+Radio-list attributes show as buttons and color squares as round swatches. With **Show drop-down lists as buttons**
+(Forma theme core → Configure → *Product options*, on by default), drop-down list attributes become buttons too; an
+optional one gets a *None* button. Shoppers without JavaScript still get the drop-down.
+
+#### Trust row and information blocks
+
+**Forma theme core → Configure → Product page: trust row and info blocks**
+
+Under the *Add to cart* button of every product page:
+
+- **Trust row** (on by default): three short reassurances, each with an icon (choose *Hidden* to leave one out) and a
+  text per language. The icons are Lock, Delivery truck and Returns at first. A text left empty uses the default:
+  *Secure checkout*, *Free shipping over* the free-shipping amount from **Shipping settings** (*Free shipping on
+  qualifying orders* when no amount is set) and *Easy returns*. `{threshold}` in a text shows that amount.
+- **Info blocks (topics)**: the system names of up to six topics to show as collapsible blocks, separated by commas,
+  for example `ShippingInfo, ProductCare` (`ShippingInfo` at first). The topic's title is the block's heading. Topics
+  that are unpublished, password protected or not in the store are skipped; a name no topic has is kept and reported
+  when you save.
+
+The product's specifications show in a collapsible block too.
+
+#### Recently viewed
+
+**Forma theme core → Configure → Product page: recently viewed**: with **Show recently viewed** ticked (the default), a
+row of the products the shopper viewed last, at the bottom of the product page. **Number of products** is from 1 to 8
+(4 by default); a value outside that range is refused with a message. It needs **'Recently viewed products' enabled**
+in **Configuration → Settings → Catalog settings**, and stays hidden until the shopper has viewed another product.
+nopCommerce remembers only as many products as **Number of 'Recently viewed products'** there, so the row never shows
+more than that; the panel tells you when either setting limits it.
+
+#### Sticky add to cart
+
+On phones, a bar with the product name, the price and an **Add to cart** button stays at the bottom of the product page while the page's own *Add to cart* button is scrolled out of view. It shows for single products, not grouped ones, and takes the place of the mobile bottom navigation while it shows.
+
+[Screenshot: A product page on a phone, scrolled down to the description, with a bar at the bottom showing Tidal Teak Lounge Chair, $980.00 and Add to cart]
+
+### Cart drawer
+
+After *Add to cart*, the **cart drawer** opens with the cart contents. Shoppers can change quantities, remove items, go to checkout or open the cart page. The cart icon in the header opens the drawer too.
+
+**Forma theme core → Configure → Cart drawer**:
+
+- **Free shipping progress** (on by default): how much more the shopper needs for free shipping, in the drawer and on
+  the cart page. It shows only when **Free shipping over 'X'** is on in **Configuration → Settings → Shipping
+  settings**, where **Value of 'X'** sets the amount.
+- **Order note link** (on by default): *Add a note to your order* in the drawer, linking to the cart page. It shows
+  only when the store has a text box checkout attribute (**Catalog → Attributes → Checkout attributes**). Whenever the
+  store has checkout attributes, nopCommerce sends shoppers from the drawer to the cart page instead of straight to
+  checkout.
+
+[Screenshot: The cart drawer open on the right of a product page: a full free shipping progress bar, one item with its option, quantity buttons and a remove button, the subtotal, a Checkout button and a View cart link]
+
+## Multi-store
+
+URL: https://nop-forma.papathemes.com/multi-store/
+
+One Forma package works for every store of a multi-store installation. Each store can have its own look and its own home page.
+
+Forma stores its settings per store. Choose a store in **Multi-store configuration for** (the store scope selector)
+at the top of the Forma settings page (**Configuration → Local plugins → Forma theme core → Configure**) or of the
+home sections page.
+
+### The theme per store
+
+nopCommerce sets the theme per store too. With a store selected in the store scope of **Configuration → Settings →
+General settings**, tick the override box of **Default store theme** and select **Forma** for that store.
+
+### Appearance per store
+
+With a store selected, tick the override box next to a setting to give that store its own value. Settings you don't
+override use the value for all stores. This works the same in every panel of the page, from Typography to Search.
+
+- For color schemes, tick **Override color schemes for this store**.
+- For the announcement bar's messages, tick **Messages for this store**.
+- Applying a preset with a store selected gives that store its own value for every setting in Typography, Layout,
+  Buttons and Color schemes. See [Presets](https://nop-forma.papathemes.com/look-and-feel/#presets).
+
+### Home page sections per store
+
+On the home sections page (**Edit home page sections**), with a store selected:
+
+- any change you make gives that store its own section list;
+- the page tells you whether the store has its own section list or uses the section list of all stores;
+- **Use the section list of all stores** returns the store to the shared list;
+- **Replace the nopCommerce home page blocks** has its own override box.
+
+## Right-to-left languages
+
+URL: https://nop-forma.papathemes.com/rtl/
+
+Forma supports right-to-left languages, such as Arabic and Hebrew.
+
+1. Go to **Configuration → Languages** and edit the language.
+2. Tick **Right-to-left**.
+3. Save.
+
+The storefront layout mirrors automatically for that language.
+
+Forma adds its texts to the languages your store has when the plugin is installed or updated. A language you add later has none of them yet: under Configuration → Languages, click Edit on English and Export resources, then edit the new language and Import resources with that file, and import the nopCommerce language pack for that language after it. Forma's texts are then in English, ready to translate under String resources.
+
+Home page section texts are translated in the section form: see [Languages](https://nop-forma.papathemes.com/home-page/#languages).
+
+## Performance tips
+
+URL: https://nop-forma.papathemes.com/performance/
+
+A few settings that keep a Forma store fast.
+
+### Turn on bundling on a live store
+
+In `App_Data/appsettings.json`, under `WebOptimizer`, set `EnableJavaScriptBundling` and `EnableCssBundling` to `true`, then restart the application. The same switches are in the admin area under **Configuration → Settings → App settings → Bundling & minimization** (**JavaScript bundling and minification**, **CSS bundling and minification**). Forma's scripts load deferred with bundling on or off.
+
+### Upload large hero pictures
+
+Upload hero slide pictures at least 2000 pixels wide (Shop the look pictures at least 1800). Forma serves smaller sizes to phones, and later hero slides load only after the page.
+
+After an update that brings new picture sizes, the first visits take a few seconds longer while nopCommerce makes them; later visits use the saved copies.
+
+### Turn off the Share button if you don't need it
+
+The product page *Share* button (ShareThis) sets third-party cookies. If you don't need it, untick **Show a share button** in the *Share* panel of **Configuration → Settings → Catalog settings**.
+
+### Fonts
+
+Forma loads its fonts from Google Fonts. If the store must not contact Google, untick **Load fonts from Google Fonts** on the Forma settings page; pages then use the fonts' system fallbacks. See [Typography](https://nop-forma.papathemes.com/look-and-feel/#typography).
+
+## Uninstall
+
+URL: https://nop-forma.papathemes.com/uninstall/
+
+How to remove Forma from your store.
+
+1. Go to **Configuration → Settings → General settings** and select another theme under **Default store theme** (in the *Common* panel). Save. In a multi-store installation, do this for every store that uses Forma.
+2. Go to **Configuration → Local plugins**, click **Uninstall** next to *Forma theme core*, restart the application, then click **Delete**.
+3. Delete the `Themes/Forma` folder if you no longer need the theme.
+
+Uninstalling the plugin removes Forma's settings and texts, including your home page sections, every store's own values and your wording of Forma.Footer.DesignedBy. Installing it again starts from the default preset (Home) and the three starting sections. To update Forma, do not uninstall it: see Update to a new version.
+
+## Frequently asked questions
+
+URL: https://nop-forma.papathemes.com/faq/
+
+Quick answers to common questions about Forma.
+
+### Setup
+
+#### Which nopCommerce versions does Forma support?
+
+nopCommerce 5.00.x. See [Getting started](https://nop-forma.papathemes.com/getting-started/).
+
+#### I uploaded the package but Forma isn't in the theme list.
+
+Click **Restart application** after uploading, install **Forma theme core** under **Configuration → Local plugins**, restart again, then select **Forma** under **Default store theme** in **Configuration → Settings → General settings**.
+
+#### Forma looks plain, and the home page has no Forma sections.
+
+The **Forma theme core** plugin is not installed or not enabled. The theme still shows your pages without it, but with default fonts and colors and without the home page sections and the other Forma settings. Install **Forma theme core** under **Configuration → Local plugins** and restart the application; then check that it is active under **Configuration → Widgets**, where Forma must stay active to apply its design settings and home page sections.
+
+#### Why doesn't my store look like the demo?
+
+The [live demos](https://nop-forma.papathemes.com/live-demos/) use their own products, pictures, menu and home page sections. Set up your [main menu](https://nop-forma.papathemes.com/header-and-menu/) and [home page sections](https://nop-forma.papathemes.com/home-page/) with your own content.
+
+### Header and menu
+
+#### My menu changes don't show on the storefront.
+
+Forma shows the **first published** main menu. A store installed with sample data has two: *Categories* (published) and *Menu* (unpublished). Publish the menu you edit and unpublish the other one. See [The main menu](https://nop-forma.papathemes.com/header-and-menu/#the-main-menu).
+
+#### My category item opens a dropdown, not a mega menu.
+
+Set its **Template** to **Grid** and remove its child menu items. When an item has child menu items, nopCommerce shows them as a dropdown. See [Mega menu](https://nop-forma.papathemes.com/header-and-menu/#mega-menu).
+
+#### Where did some of my menu items go?
+
+On wide screens, items that don't fit on one row move into the **More** dropdown at the end of the menu.
+
+### Home page
+
+#### I see the nopCommerce home page blocks under Forma's sections.
+
+**Replace the nopCommerce home page blocks** on the home sections page is ticked by default; if it was unticked, tick it and click **Save** next to it. It works only while *Forma theme core* is active under **Configuration → Widgets**. In a multi-store installation, check it with your store selected in the store scope.
+
+#### A slider still shows under Forma's sections.
+
+That's the **Swiper** widget from the nopCommerce sample data. Turn it off in **Configuration → Widgets**.
+
+#### The newsletter section shows text but no form.
+
+Your store asks for a captcha to subscribe. The section then shows its text only, and the footer newsletter box takes subscriptions.
+
+#### A tab bar appeared at the bottom of my store on phones after updating.
+
+That is the **Mobile bottom navigation** (Home, Search, Cart, Account), added in 1.1.0 and on by default. To remove it, untick *Show on phones* under **Forma theme core → Configure → Mobile bottom navigation**. See [Header and menu](https://nop-forma.papathemes.com/header-and-menu/#mobile-bottom-navigation).
+
+### Product cards
+
+#### Cards don't change picture on hover.
+
+The hover picture is the product's second picture. Add a second picture to the product.
+
+#### The quick view button doesn't show on my phone.
+
+Card buttons show on devices with a mouse. On touch screens the card opens the product page.
+
+### Footer
+
+#### The payment icons don't show in my footer.
+
+They are off by default. Under **Forma theme core → Configure → Footer payment icons**, tick *Show payment icons* and at least one payment method under *Icons*, then click the panel's **Save**. See [Look and feel](https://nop-forma.papathemes.com/look-and-feel/#footer-payment-icons).
+
+#### Can I change or remove "Theme designed by PapaThemes" in the footer?
+
+Yes. It is the locale resource `Forma.Footer.DesignedBy` (default: `Theme designed by {0}`, where `{0}` becomes the
+PapaThemes link). Under **Configuration → Languages**, click **Edit** on a language, open **String resources**, search
+for `Forma.Footer.DesignedBy` and edit its value:
+
+- to reword it, keep `{0}` where the PapaThemes link goes, for example `Design: {0}`;
+- to hide it, set the value to `-` (any text without `{0}` hides the line).
+
+Do this for each language your store uses. Plugin updates keep your value; uninstalling the plugin removes it.
+
+### Design
+
+#### I reworded a Forma text and an update put it back.
+
+A plugin update writes all of Forma's `Forma.` texts again, except `Forma.Footer.DesignedBy`. Reword them again after
+the update. See [Storefront texts](https://nop-forma.papathemes.com/look-and-feel/#storefront-texts).
+
+#### I saved a setting but nothing changed.
+
+Each panel on the Forma settings page below *Color schemes* has its own **Save** button, and saves only that panel.
+In a multi-store installation, check which store is selected in **Multi-store configuration for** at the top of the
+page. See [Look and feel](https://nop-forma.papathemes.com/look-and-feel/).
+
+#### Can I stop the store from loading Google Fonts?
+
+Yes. Untick **Load fonts from Google Fonts** in the [Typography](https://nop-forma.papathemes.com/look-and-feel/#typography) settings.
+
+#### I applied a preset and lost my colors.
+
+Applying a preset replaces fonts, buttons, layout and every color scheme. Set your colors again under **Color schemes**, or apply the preset you used before and adjust it.
+
+#### My store turned dark after updating.
+
+From 1.1.7 Forma has a dark mode that follows each visitor's device setting by default, so visitors whose device is
+set to dark see the dark look. To keep the store light, untick **Enable dark mode** under **Forma theme core →
+Configure → Color schemes → Light and dark mode**. See [Dark mode](https://nop-forma.papathemes.com/look-and-feel/#dark-mode).
+
+#### My logo looks different in dark mode.
+
+nopCommerce keeps one logo, made for a light background, so Forma shows it inverted where dark mode turns the header
+or footer dark. From 1.1.10 you can upload a light version instead: **Forma theme core → Configure → Layout → Logo
+for dark mode**. See
+[The logo in dark mode](https://nop-forma.papathemes.com/look-and-feel/#the-logo-in-dark-mode).
+
+## Support
+
+URL: https://nop-forma.papathemes.com/support/
+
+How to get help with Forma from PapaThemes.
+
+### How to get support
+
+1. Check this documentation and the [FAQ](https://nop-forma.papathemes.com/faq/). Many questions are answered there.
+2. If you still need help, contact PapaThemes through the contact page on our website.
+
+Contact PapaThemes
+
+### What to include
+
+Include these details so we can help on the first reply:
+
+- Your store URL.
+- Your **nopCommerce version** and **Forma version**. The nopCommerce version is at the bottom of every admin page and under **System → System information**; the Forma version is the version of *Forma theme core* under **Configuration → Local plugins**.
+- What you expected, what happened, and the steps or page where we can see it.
+- A screenshot or a short screen recording.
+
+Never send passwords. Don't include your admin password or login in a message.
+
+### Release notes
+
+See the [release notes](https://nop-forma.papathemes.com/release-notes/) for what changed in each version.
+
+## Release notes
+
+URL: https://nop-forma.papathemes.com/release-notes/
+
+What's new in each version of Forma for nopCommerce.
+
+### 1.1.11
+
+- [Logo for dark mode](https://nop-forma.papathemes.com/look-and-feel/#the-logo-in-dark-mode): with **Default mode** set to Dark, the dark logo loads
+  with the page, since most visitors see it first.
+- Product page: the Description, Specifications and info block titles are marked up as headings, so search engines
+  and screen readers read the page in order. They look as before.
+- Quick view: the quantity and **Add to cart** row stays at the bottom of the quick view on narrow windows too, not
+  only on phones.
+
+Updating from 1.1.10: replace the two folders as in [Update to a new version](https://nop-forma.papathemes.com/getting-started/#update-to-a-new-version);
+no new settings.
+
+### 1.1.10
+
+- [Logo for dark mode](https://nop-forma.papathemes.com/look-and-feel/#the-logo-in-dark-mode): upload a light version of your logo (per store).
+  Where dark mode turns a light header, footer or mobile menu dark, Forma shows it instead of the inverted regular
+  logo. Leave it empty to keep the inverted logo.
+- Forma theme core settings: saving with one store picked in the store scope no longer fails when Default mode, the
+  fonts, the page width or the color schemes are not overridden for that store.
+
+Updating from 1.1.9: replace the two folders as in [Update to a new version](https://nop-forma.papathemes.com/getting-started/#update-to-a-new-version);
+the update adds the new setting's texts.
+
+### 1.1.9
+
+- Shop the look: an open product card is no longer covered by the dots that come after it.
+
+Updating from 1.1.8: replace the two folders; no new settings.
+
+### 1.1.8
+
+- Catalog toolbar: the sort, page size and view controls share one compact height, so the toolbar row lines up and
+  takes less room.
+
+Updating from 1.1.7: replace the two folders; no new settings.
+
+### 1.1.7
+
+Dark mode, logo width settings and a design review of the live demos:
+
+- Presets renamed after their [live demo stores](https://nop-forma.papathemes.com/live-demos/): Atelier is now **Home**, Living is **Wear**, Luma is
+  **Skin** and Noble is **Jewel**. The update renames the preset saved for each store; nothing else changes. The demo
+  stores moved to `nop-forma-wear`, `nop-forma-skin` and `nop-forma-jewel.papathemes.com` (Forma Home stays on
+  `nop-forma-demo`); the old `nop-forma-living`, `nop-forma-luma` and `nop-forma-noble` addresses redirect. The
+  entries below keep the names used at the time.
+- [Dark mode](https://nop-forma.papathemes.com/look-and-feel/#dark-mode): **Enable dark mode**, **Default mode** (System, Dark, Light) and **Show the
+  light/dark switch to visitors**, with a dark palette for every color scheme and preset. Visitors get a sun/moon
+  button in the header and a *Theme* row in the mobile menu, and their choice is remembered. The logo is shown
+  inverted where dark mode turns a light header or footer dark; a separate dark-mode logo is planned.
+- [Logo width](https://nop-forma.papathemes.com/header-and-menu/#logo-width): **Logo width (px)** and **Logo width on mobile (px)**; the logo keeps its
+  shape and the header does not shift while it loads.
+- Footer: the "Theme designed by PapaThemes" line is the locale resource `Forma.Footer.DesignedBy`; reword it or set
+  it to `-` to hide it, and plugin updates keep your value. See the [FAQ](https://nop-forma.papathemes.com/faq/#footer).
+- Catalog: toolbar selects and view buttons follow the button corner style; list view groups the card buttons;
+  filter chips evenly spaced on phones.
+- Product page: the estimate shipping popup shows the address fields in a grid and the shipping options as cards;
+  availability, SKU and delivery date share one line.
+- Cart: the discount and gift card codes each have one combined field and button; each preset has one corner style
+  for cards and panels.
+- Pages: one spacing scale for headings, lists and tables in topics, blog posts and accordions; the contact page
+  card has labelled groups; the login page explains guest checkout and registering; blog comments show an initial,
+  the name and the date.
+
+Dark mode is on after the update and follows each visitor's device, so visitors with a dark device see the dark look. To keep the store light, untick Enable dark mode.
+
+Updating from 1.1.6 or earlier: replace the two folders as in
+[Update to a new version](https://nop-forma.papathemes.com/getting-started/#update-to-a-new-version); the plugin adds its new texts and settings and
+renames the preset the first time the store starts.
+
+### 1.1.6
+
+An eighth design review, checked on the four [live demos](https://nop-forma.papathemes.com/live-demos/), one for each preset:
+
+- Color: every preset's color schemes meet WCAG AA contrast (secondary text, links, stars, sale and error text, field
+  borders); a section on another color scheme keeps that scheme's text colors; dark schemes get dark form fields; the
+  Configure page [warns](https://nop-forma.papathemes.com/look-and-feel/#color-schemes) when an accent color is too light for links or count badges.
+- Layout: a page header with breadcrumbs on every page; the home page's first section sits right under the header;
+  refined type scale, heading weights, fields and buttons.
+- Catalog: card and product page pictures share one portrait shape; refreshed swatches, pagination, filter drawer and
+  ratings; card names no longer clip the tails of letters; a *Featured* sort; the toolbar stays on one row on tablets
+  and the page-size choice follows the filtered results.
+- Product: quick view on desktop with a full-height picture column; four related products, without a lone card on
+  the last row; the quick search shows old prices struck through.
+- Cart and checkout: *Estimated total* until shipping is known, *Free* for free shipping, no tax line when the tax is
+  zero; addresses in postal order on the Addresses page, in order details and at the confirm step; empty phone and
+  fax lines are hidden.
+- Account and pages: more space between the account menu and the page; FAQ questions written as `` show as an
+  accordion; the forum search field has a visible border.
+
+Updating from 1.1.5 or earlier: replace the two folders as in
+[Update to a new version](https://nop-forma.papathemes.com/getting-started/#update-to-a-new-version); the plugin adds its new texts the first time the
+store starts.
+
+### 1.1.5
+
+Polish from the sixth and seventh review rounds:
+
+- Product page: the wishlist button shows when a product is saved; action buttons in one row; two columns from
+  tablet width.
+- Catalog and header: one layout switch at 1024 pixels; card names stay at two lines; a side drawer for the menu on
+  tablets; Esc closes the More menu.
+- Cart and checkout: a new thank-you page; order details and the confirm step aligned; cart drawer totals dim while
+  a quantity saves.
+- Forms: errors returned by the server are announced and focused; empty password, review and comment fields are
+  caught before sending.
+- Pages: full empty states for recently viewed, search and compare; the sitemap shows the category tree; the
+  store-closed page shows only the notice.
+- Admin: the [home sections](https://nop-forma.papathemes.com/home-page/) list shows each section's status with Hide and Show; out-of-range numbers
+  are refused with a message; the preset reads "(modified)" after you change its values.
+
+### 1.1.4
+
+Fixes from a sixth review round:
+
+- Every page: the theme's stylesheets stay in their intended order when nopCommerce bundles them (home carousels,
+  login and account pages showed wrongly with bundling on).
+- Home sections: hero slides, testimonial photos and brand logos have a picture upload with a preview again.
+- Wide screens: page content and the hero's text line up with the header; short rows of related and recently viewed
+  products are centred.
+- Product page: sharper main pictures on large and high-density screens.
+- Add to cart: a failed request shows a message by the button.
+- Checkout: the order summary shows the subtotal until the total is known; address errors list one line per field;
+  *Checkout as guest* comes first on the checkout login page.
+- Cookie notice: a bar along the bottom of the screen in the theme's colours.
+- Admin: [Apply preset](https://nop-forma.papathemes.com/look-and-feel/#presets) asks before it replaces your settings.
+
+### 1.1.3
+
+- **Footer payment icons**: show the payment methods your store takes (Visa, Mastercard, American Express, Discover,
+  Diners Club, JCB, Maestro, UnionPay, PayPal, Apple Pay, Google Pay) in the footer's bottom bar. Off until you turn it
+  on; see [Look and feel](https://nop-forma.papathemes.com/look-and-feel/#footer-payment-icons).
+
+### 1.1.2
+
+- Faster pages on phones: the home, category and product pages load only the stylesheets they use; the home page
+  fetches fewer pictures before its first picture shows; the store logo comes as a small copy instead of the full upload.
+- Without JavaScript, the menu on phones and tablets takes its own scrolling row instead of covering the logo.
+- Drop-down arrows follow the text colour, so they show on dark colour schemes.
+- Cart drawer: a quantity being typed is kept, and not sent early, when another line updates.
+
+### 1.1.1
+
+Changes from a review by a business analyst, a designer and shoppers:
+
+- Product page: colour swatches work with the keyboard and name the chosen value; one accordion for description,
+  specifications, shipping and care; reviews with a summary, *Write a review* and cards; quick view side by side on
+  larger screens and as a bottom sheet on phones.
+- Catalog and search: cards line up whatever their details; filter chips with *Clear all*; the Back button steps through
+  filter, sort and page changes; new setting [Search in product descriptions](https://nop-forma.papathemes.com/header-and-menu/#search); prices in
+  search suggestions.
+- Cart, checkout and account: order summary beside the checkout steps; Checkout higher on the phone cart; account
+  overview, order cards with status, address cards; show password on register.
+- Home and global: compact hero on phones, swipeable testimonials, one focus-ring colour, cleaner 404, blog, contact
+  and empty pages.
+- Fix: category product sections on the home page include subcategories (when the store shows them).
+
+### 1.1.0
+
+New storefront features, each with its own card on the Forma theme core *Configure* page:
+
+- [Mobile bottom navigation](https://nop-forma.papathemes.com/header-and-menu/#mobile-bottom-navigation) (Home, Search, Cart, Account) on phones.
+  **On by default**: turn it off under *Mobile bottom navigation*.
+- [Announcement bar](https://nop-forma.papathemes.com/header-and-menu/#announcement-bar): up to three messages per store and language. Off by default.
+- Cart drawer and cart page: [free-shipping progress](https://nop-forma.papathemes.com/product-page/#cart-drawer) and a drawer footer with Checkout
+  and View cart.
+- Product page: [trust row, information blocks](https://nop-forma.papathemes.com/product-page/#trust-row-and-information-blocks), collapsible
+  specifications, [recently viewed products](https://nop-forma.papathemes.com/product-page/#recently-viewed).
+- [Product cards](https://nop-forma.papathemes.com/product-page/#card-details): manufacturer line, *Sold out* badge, sale badge ("Sale" or "-15%"),
+  colour swatches.
+- [Product options](https://nop-forma.papathemes.com/product-page/#product-options): drop-down attributes as buttons.
+- Category pages: filters in a drawer on tablets and phones.
+- Home page sections: [product carousel](https://nop-forma.papathemes.com/home-page/#product-grid), [Shop the look](https://nop-forma.papathemes.com/home-page/#shop-the-look),
+  [Trust strip](https://nop-forma.papathemes.com/home-page/#trust-strip) and [Video](https://nop-forma.papathemes.com/home-page/#video); a separate hero height on phones.
+
+### 1.0.0
+
+First release of Forma for nopCommerce 5.00.
+
+- Four presets: Atelier, Living, Luma and Noble.
+- Typography, layout, button and color scheme settings, with six color schemes, in the Forma theme core plugin.
+- Home page built from sections: hero slideshow, product grid, category grid, image with text, rich text, testimonials, logo list and newsletter, each with its own color scheme and padding, and translations per language.
+- Mega menu from nopCommerce's Grid menu template, a More menu for long menus, and a side drawer menu on phones.
+- Search dialog with nopCommerce's search autocomplete.
+- Product cards with a second picture on hover, quick view and quick add.
+- Sticky add to cart bar on phones and a cart drawer.
+- Settings and home page sections per store in multi-store installations.
+- Right-to-left language support.

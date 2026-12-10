@@ -49,3 +49,12 @@ jekyll serve
 ```
 
 Then open http://localhost:4000.
+
+## AI search files
+
+`llms.txt` (Liquid, built by Jekyll), `robots.txt` and `_includes/jsonld.html` help search engines and AI assistants
+read the docs. After editing any page or the FAQ, regenerate `llms-full.txt` and `_includes/faq-jsonld.html`:
+
+```sh
+python3 scripts/build-llms.py
+```

@@ -1,0 +1,57 @@
+{%- comment -%} Structured data for search engines and AI assistants. FAQ data is generated: scripts/build-llms.py. {%- endcomment -%}
+{%- assign product_id = site.product_url | append: '#software' -%}
+{%- if page.url == '/' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": {{ product_id | jsonify }},
+  "name": "Forma",
+  "alternateName": "Forma nopCommerce theme",
+  "description": "An editorial storefront theme for nopCommerce 5.00 with four presets (Home, Wear, Skin, Jewel), dark mode, a mega menu, quick view, a cart drawer and a home page builder, sold as one package with the Forma theme core plugin.",
+  "applicationCategory": "WebApplication",
+  "applicationSubCategory": "Ecommerce theme",
+  "operatingSystem": {{ site.platform | jsonify }},
+  "softwareVersion": {{ site.theme_version | jsonify }},
+  "url": {{ site.product_url | jsonify }},
+  "image": {{ '/assets/images/home.jpg' | absolute_url | jsonify }},
+  "sameAs": [{{ site.marketplace_url | jsonify }}],
+  "offers": {
+    "@type": "Offer",
+    "price": {{ site.price_usd | jsonify }},
+    "priceCurrency": "USD",
+    "url": {{ site.product_url | jsonify }},
+    "availability": "https://schema.org/InStock"
+  },
+  "publisher": {"@type": "Organization", "name": "PapaThemes", "url": "https://papathemes.com/"},
+  "author": {"@type": "Organization", "name": "PapaThemes", "url": "https://papathemes.com/"}
+}
+</script>
+{%- elsif page.title and page.url != '/404.html' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": {{ page.title | jsonify }},
+      "description": {{ page.lead | default: site.description | strip_html | jsonify }},
+      "url": {{ page.url | absolute_url | jsonify }},
+      "inLanguage": {{ site.lang | jsonify }},
+      "about": {"@type": "SoftwareApplication", "@id": {{ product_id | jsonify }}, "name": "Forma", "operatingSystem": {{ site.platform | jsonify }}, "url": {{ site.product_url | jsonify }}},
+      "publisher": {"@type": "Organization", "name": "PapaThemes", "url": "https://papathemes.com/"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Forma documentation", "item": {{ '/' | absolute_url | jsonify }}},
+        {"@type": "ListItem", "position": 2, "name": {{ page.title | jsonify }}, "item": {{ page.url | absolute_url | jsonify }}}
+      ]
+    }
+  ]
+}
+</script>
+{%- endif %}
+{%- if page.url == '/faq/' %}
+{% include faq-jsonld.html %}
+{%- endif %}

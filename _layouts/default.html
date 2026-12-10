@@ -8,11 +8,13 @@
   {%- else %}
   <title>{{ site.title }}</title>
   {%- endif %}
-  <meta name="description" content="{{ page.description | default: site.description | strip_html | strip_newlines | escape }}">
+  <meta name="description" content="{{ page.description | default: page.lead | default: site.description | strip_html | strip_newlines | escape }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <meta name="color-scheme" content="light dark">
   <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  <link rel="alternate" type="text/plain" title="LLM-friendly summary" href="{{ '/llms.txt' | relative_url }}">
+  {%- include jsonld.html %}
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -56,7 +58,7 @@
 
   <footer class="site-footer">
     <p>{{ site.theme_name }} {{ site.theme_version }} for {{ site.platform }}, by {{ site.theme_author }}. &copy; {{ site.time | date: '%Y' }} {{ site.theme_author }}.</p>
-    <p><a href="{{ '/live-demos/' | relative_url }}">Live demos</a> · <a href="{{ '/support/' | relative_url }}">Support</a> · <a href="{{ site.contact_url }}">Contact PapaThemes</a> · <a href="{{ '/release-notes/' | relative_url }}">Release notes</a></p>
+    <p><a href="{{ '/live-demos/' | relative_url }}">Live demos</a> · <a href="{{ '/support/' | relative_url }}">Support</a> · <a href="{{ site.contact_url }}">Contact PapaThemes</a> · <a href="{{ '/release-notes/' | relative_url }}">Release notes</a> · <a href="{{ site.product_url }}">Get Forma</a></p>
   </footer>
   <script>
     // Collapse the menu by default on small screens; it stays a native <details> so it works without this script.
