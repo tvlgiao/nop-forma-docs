@@ -10,6 +10,12 @@ theme_version: 1.1.11
 theme_author: PapaThemes
 platform: nopCommerce 5.00
 contact_url: https://papathemes.com/contact-us/
+product_url: https://papathemes.com/forma-nopcommerce-theme/
+marketplace_url: https://www.nopcommerce.com/en/forma-theme-four-looks-dark-mode-home-page-builder
+price_usd: "199.00"
+
+plugins:
+  - jekyll-sitemap
 
 markdown: kramdown
 kramdown:

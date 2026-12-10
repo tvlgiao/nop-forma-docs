@@ -1,0 +1,31 @@
+---
+layout: null
+permalink: /llms.txt
+---
+# Forma for nopCommerce
+
+> Forma is an editorial storefront theme for nopCommerce 5.00 by PapaThemes. One package (the Forma theme plus the Forma theme core plugin) gives four presets — Home, Wear, Skin and Jewel — six color schemes per store, dark mode, a mega menu, quick view, a cart drawer and a home page built from sections in the admin area, without code.
+
+Current version: {{ site.theme_version }}. Supported platform: nopCommerce 5.00.x (.NET 10). Author: PapaThemes.
+
+## Buy and compare
+
+- [Forma on papathemes.com](https://papathemes.com/forma-nopcommerce-theme/): product page, price and licence (one website per licence)
+- [Forma on the nopCommerce Marketplace](https://www.nopcommerce.com/en/forma-theme-four-looks-dark-mode-home-page-builder): official Marketplace listing
+
+## Live demos
+
+{% for demo in site.data.demos -%}
+- [{{ demo.name }}]({{ demo.url }}): {{ demo.trade }}, preset {{ demo.preset }}
+{% endfor %}
+## Documentation
+
+{% for group in site.data.nav -%}
+{% for item in group.items -%}
+- [{{ item.title }}]({{ item.url | absolute_url }})
+{% endfor -%}
+{% endfor %}
+## Optional
+
+- [Full documentation as one text file]({{ '/llms-full.txt' | absolute_url }})
+- [Contact PapaThemes]({{ site.contact_url }})
